@@ -4,12 +4,12 @@
     "country": "GB",
     "segment": "uk",
     "repo": "UK-Casual-Part-Time-Jobs",
-    "sourceTimestamp": "2026-12-15T20:36:45.089Z",
+    "sourceTimestamp": "2026-12-15T20:41:28.756Z",
     "releaseReady": true,
     "tagging_source": "employmentTypeNorm",
     "policyVersion": "uk-directory-2000-seasonal-tags-20260907",
     "quality": {
-      "sourceSha256": "f78518d0b0a82cdd703f30b82ad6e8180c87c569d73d8b96dc15c1bda72ba2e5",
+      "sourceSha256": "2d0afccf95a138a1b47abb01eb8711bd5a80ae3ab51086a5b868adbeca9364e2",
       "quarantinedRows": 39040,
       "duplicateRows": 31
     },
@@ -22,7 +22,7 @@
     "site_slug": "uk",
     "lang": "en",
     "as_of": "2026-12-15",
-    "generated_at": "2026-12-15T20:36:45.089Z",
+    "generated_at": "2026-12-15T20:41:28.756Z",
     "window_days": 45
   },
   "categories": [
