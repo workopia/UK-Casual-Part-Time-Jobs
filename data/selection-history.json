@@ -37162,5 +37162,77 @@
       }
     ],
     "meaning": "No longer selected; not proof of closure"
+  },
+  {
+    "asOf": "2026-12-16",
+    "removed": [
+      {
+        "id": "c507e5392c9e37bbe3abb2600e5262a6",
+        "company": "McDonald's UK",
+        "role": "Overnight Crew Member",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "c5b8180a796a3ce21ac7f2e7b5d6611b",
+        "company": "SKECHERS USA Inc",
+        "role": "Sales Associate",
+        "location": "Banbury, United Kingdom"
+      },
+      {
+        "id": "5fe8e944c328d073b58f11d9a5e9350d",
+        "company": "Morrisons",
+        "role": "Customer Assistant - Market Street & Cafe",
+        "location": "The Garden, United Kingdom"
+      },
+      {
+        "id": "70db110867801fe9972b249b8fc009e6",
+        "company": "SSP Group plc",
+        "role": "Barista - Starbucks",
+        "location": "Bristol; United Kingdom"
+      },
+      {
+        "id": "aa335c3ce2a339bf2ad49a58e031b2b2",
+        "company": "Shiseido",
+        "role": "City Retail (north)",
+        "location": "North UK; Selfridges Trafford; Selfridges Exchange; JLP Liverpool; Boots Market St; Sephora Trafford"
+      },
+      {
+        "id": "46baa75fca6aa27f3be2a5b51cb00d4d",
+        "company": "Park Hyatt Melbourne",
+        "role": "Chef De Partie - Flexi Hours",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "4807f023cfe08a159c2a4341d406e36d",
+        "company": "Coach (Tapestry, Inc.)",
+        "role": "Temporary Sales Associate - 32 Hours",
+        "location": "Edinburgh, United Kingdom"
+      },
+      {
+        "id": "1638e2443487366f0a0e2ac9dbebf261",
+        "company": "Nobilis Care",
+        "role": "Female Care Assistant",
+        "location": "All Locations, GB"
+      },
+      {
+        "id": "a0e0727a101d9b614002df73032f7087",
+        "company": "Nobilis Care",
+        "role": "Care Assistant Evenings & Weekends",
+        "location": "All Locations, GB"
+      },
+      {
+        "id": "cd57afe8e69c1ef2ecaa223eab9d65e0",
+        "company": "Nobilis Care",
+        "role": "Care Assistant",
+        "location": "All Locations, GB"
+      },
+      {
+        "id": "df96e5651ee32c05711d4673f541b8c3",
+        "company": "Nobilis Care",
+        "role": "Self Employed Live In Care Assistant",
+        "location": "Salisbury, GB; Amesbury, GB"
+      }
+    ],
+    "meaning": "No longer selected; not proof of closure"
   }
 ]

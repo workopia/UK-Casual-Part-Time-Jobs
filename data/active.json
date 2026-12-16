@@ -1,7 +1,13 @@
 {
-  "asOf": "2026-12-15",
-  "count": 1395,
+  "asOf": "2026-12-16",
+  "count": 1388,
   "jobs": {
+    "251a9e84dc4ae8ef05134a56fe3d670a": {
+      "id": "251a9e84dc4ae8ef05134a56fe3d670a",
+      "company": "McDonald's UK",
+      "role": "Overnight Crew Member",
+      "location": "London, United Kingdom"
+    },
     "a3da269f793982088a3e30c70014fa00": {
       "id": "a3da269f793982088a3e30c70014fa00",
       "company": "Sports Direct",
@@ -110,6 +116,12 @@
       "role": "Retail Sales Assistant - Stratford - Part Time",
       "location": "Stratford; London; United Kingdom"
     },
+    "023a0860537f8f17f4e419ccb969c13c": {
+      "id": "023a0860537f8f17f4e419ccb969c13c",
+      "company": "Agincare Group",
+      "role": "Bank Housekeeper Chard , United Kingdom (incl. Northern Ireland) £12.72 Part Time Apply By 14 January, 2027",
+      "location": "Chard, United Kingdom"
+    },
     "eb96acc7ca9bb5c70438d986ccf39780": {
       "id": "eb96acc7ca9bb5c70438d986ccf39780",
       "company": "Barry Callebaut AG",
@@ -214,7 +226,7 @@
     },
     "59eae089c1f19c7e5e62dc1ab156bec4": {
       "id": "59eae089c1f19c7e5e62dc1ab156bec4",
-      "company": "Web Corporativa Santander",
+      "company": "GRUPO SANTANDER",
       "role": "Customer Experience Advisor | S1 | Retail Banking | Perth",
       "location": "Perth; United Kingdom"
     },
@@ -602,12 +614,6 @@
       "role": "Team Member 19 Market Place Rugby, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 11 January, 2027 Posted On 12 December, 2026 Contract Hours 16",
       "location": "Rugby, United Kingdom"
     },
-    "c507e5392c9e37bbe3abb2600e5262a6": {
-      "id": "c507e5392c9e37bbe3abb2600e5262a6",
-      "company": "McDonald's UK",
-      "role": "Overnight Crew Member",
-      "location": "London, United Kingdom"
-    },
     "cb156ab620d96d5668f6eedb3abbd506": {
       "id": "cb156ab620d96d5668f6eedb3abbd506",
       "company": "Lidl",
@@ -787,12 +793,6 @@
       "company": "Welcome Break",
       "role": "Chef Team Member",
       "location": "Boxworth, United Kingdom"
-    },
-    "c5b8180a796a3ce21ac7f2e7b5d6611b": {
-      "id": "c5b8180a796a3ce21ac7f2e7b5d6611b",
-      "company": "SKECHERS USA Inc",
-      "role": "Sales Associate",
-      "location": "Banbury, United Kingdom"
     },
     "900b1223f96eda30c6baa8e23ec687a5": {
       "id": "900b1223f96eda30c6baa8e23ec687a5",
@@ -1070,6 +1070,12 @@
       "role": "Temporary Hgv Class 1 Driver",
       "location": "Stoke, United Kingdom"
     },
+    "33e3ded71b898403a5819adee52397f4": {
+      "id": "33e3ded71b898403a5819adee52397f4",
+      "company": "SKECHERS USA Inc",
+      "role": "Sales Associate",
+      "location": "Oxford, United Kingdom"
+    },
     "93ab8516ce3a37534533d3d799911b49": {
       "id": "93ab8516ce3a37534533d3d799911b49",
       "company": "Junior Adventures Group",
@@ -1207,6 +1213,12 @@
       "company": "Right There",
       "role": "Support Worker - Outreach",
       "location": "Hamilton, United Kingdom"
+    },
+    "367b218826f2dd46ea1ea9b474231308": {
+      "id": "367b218826f2dd46ea1ea9b474231308",
+      "company": "careers",
+      "role": "Cleaner Kettering , United Kingdom £26,427 - £26,847 - Pro Rata Part Time Apply By 3 January, 2027 Job Posted Date 10 December, 2026",
+      "location": "Kettering, United Kingdom"
     },
     "4bc68de13ed77a2f429ee91539ea9237": {
       "id": "4bc68de13ed77a2f429ee91539ea9237",
@@ -3164,12 +3176,6 @@
       "role": "Main - Sales Assistant",
       "location": "Channel Tunnel, United Kingdom"
     },
-    "5fe8e944c328d073b58f11d9a5e9350d": {
-      "id": "5fe8e944c328d073b58f11d9a5e9350d",
-      "company": "Morrisons",
-      "role": "Customer Assistant - Market Street & Cafe",
-      "location": "The Garden, United Kingdom"
-    },
     "411c193cd359647c7c78dd7da4c369ce": {
       "id": "411c193cd359647c7c78dd7da4c369ce",
       "company": "Greene King",
@@ -4700,12 +4706,6 @@
       "role": "Kitchen Porter, London Stadium",
       "location": "Stratford, London, United Kingdom"
     },
-    "70db110867801fe9972b249b8fc009e6": {
-      "id": "70db110867801fe9972b249b8fc009e6",
-      "company": "SSP Group plc",
-      "role": "Barista - Starbucks",
-      "location": "Bristol; United Kingdom"
-    },
     "5154c7829161690218344cab52aadc6d": {
       "id": "5154c7829161690218344cab52aadc6d",
       "company": "The Rank Group",
@@ -4789,12 +4789,6 @@
       "company": "Mulberry Group PLC",
       "role": "Sales Assistant (pt12)",
       "location": "Glasgow; United Kingdom"
-    },
-    "aa335c3ce2a339bf2ad49a58e031b2b2": {
-      "id": "aa335c3ce2a339bf2ad49a58e031b2b2",
-      "company": "Shiseido",
-      "role": "City Retail (north)",
-      "location": "North UK; Selfridges Trafford; Selfridges Exchange; JLP Liverpool; Boots Market St; Sephora Trafford"
     },
     "0199edfdd8eb490cdad63e167673f21b": {
       "id": "0199edfdd8eb490cdad63e167673f21b",
@@ -5059,12 +5053,6 @@
       "company": "The Estée Lauder Companies Inc.",
       "role": "Beauty Advisor- Estée Lauder -Part Time-UK.Londonderry.Boots.Retail Store-Londonderry,Antrim",
       "location": "Londonderry, Northern Ireland, GB"
-    },
-    "46baa75fca6aa27f3be2a5b51cb00d4d": {
-      "id": "46baa75fca6aa27f3be2a5b51cb00d4d",
-      "company": "Park Hyatt Melbourne",
-      "role": "Chef De Partie - Flexi Hours",
-      "location": "London, United Kingdom"
     },
     "07024e3b01588a5baf27e144bbed24db": {
       "id": "07024e3b01588a5baf27e144bbed24db",
@@ -8341,36 +8329,6 @@
       "company": "Costa Coffee",
       "role": "Barista Seasonal, Upper Mall 8hours",
       "location": "Upper Mall, United Kingdom"
-    },
-    "4807f023cfe08a159c2a4341d406e36d": {
-      "id": "4807f023cfe08a159c2a4341d406e36d",
-      "company": "Coach (Tapestry, Inc.)",
-      "role": "Temporary Sales Associate - 32 Hours",
-      "location": "Edinburgh, United Kingdom"
-    },
-    "1638e2443487366f0a0e2ac9dbebf261": {
-      "id": "1638e2443487366f0a0e2ac9dbebf261",
-      "company": "Nobilis Care",
-      "role": "Female Care Assistant",
-      "location": "All Locations, GB"
-    },
-    "a0e0727a101d9b614002df73032f7087": {
-      "id": "a0e0727a101d9b614002df73032f7087",
-      "company": "Nobilis Care",
-      "role": "Care Assistant Evenings & Weekends",
-      "location": "All Locations, GB"
-    },
-    "cd57afe8e69c1ef2ecaa223eab9d65e0": {
-      "id": "cd57afe8e69c1ef2ecaa223eab9d65e0",
-      "company": "Nobilis Care",
-      "role": "Care Assistant",
-      "location": "All Locations, GB"
-    },
-    "df96e5651ee32c05711d4673f541b8c3": {
-      "id": "df96e5651ee32c05711d4673f541b8c3",
-      "company": "Nobilis Care",
-      "role": "Self Employed Live In Care Assistant",
-      "location": "Salisbury, GB; Amesbury, GB"
     }
   }
 }
