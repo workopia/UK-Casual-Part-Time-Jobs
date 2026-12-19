@@ -1,11 +1,269 @@
 {
-  "asOf": "2026-12-18",
-  "count": 1353,
+  "asOf": "2026-12-19",
+  "count": 1330,
   "jobs": {
+    "5cc39e998c2bd6f2f06cb02403e3ef63": {
+      "id": "5cc39e998c2bd6f2f06cb02403e3ef63",
+      "company": "Mountain Warehouse",
+      "role": "Uk Sales Assistant (chain 2)",
+      "location": "Fulham, United Kingdom"
+    },
+    "e59e2c1a8fccacaf343ea7e9a30a4385": {
+      "id": "e59e2c1a8fccacaf343ea7e9a30a4385",
+      "company": "Mountain Warehouse",
+      "role": "Uk Sales Assistant (chain 1)",
+      "location": "Maidstone, United Kingdom"
+    },
+    "e787c80b661d3565eeb12887d8f05eb0": {
+      "id": "e787c80b661d3565eeb12887d8f05eb0",
+      "company": "DPD",
+      "role": "Warehouse Operative - Days",
+      "location": "Darlington; United Kingdom"
+    },
+    "4460690d52b77df337ed6c040aff390b": {
+      "id": "4460690d52b77df337ed6c040aff390b",
+      "company": "DPD",
+      "role": "Part Time Warehouse Operative",
+      "location": "Leicester, United Kingdom"
+    },
+    "b9eae3ac086d318a2daf4e972267bcdf": {
+      "id": "b9eae3ac086d318a2daf4e972267bcdf",
+      "company": "JL",
+      "role": "Cleaner",
+      "location": "Leeds, United Kingdom"
+    },
+    "f529206f1f0f1b206b0dacc03912b965": {
+      "id": "f529206f1f0f1b206b0dacc03912b965",
+      "company": "Primark",
+      "role": "Visual Merchandiser",
+      "location": "Taunton, United Kingdom"
+    },
+    "ea2e6d4a19d3c6bc7d8ac56d42b50a0e": {
+      "id": "ea2e6d4a19d3c6bc7d8ac56d42b50a0e",
+      "company": "Primark",
+      "role": "Retail Assistant",
+      "location": "Winchester; United Kingdom"
+    },
+    "1b944951b2bda8dd609370df299068ef": {
+      "id": "1b944951b2bda8dd609370df299068ef",
+      "company": "Entain",
+      "role": "Stadia - Cleaner",
+      "location": "Hove; United Kingdom"
+    },
+    "c8c6a52cc71c7f2aced4421287681301": {
+      "id": "c8c6a52cc71c7f2aced4421287681301",
+      "company": "Greene King",
+      "role": "Cleaner",
+      "location": "Stratford, United Kingdom"
+    },
+    "2f806de22c078f5714ad1dbb6b856db2": {
+      "id": "2f806de22c078f5714ad1dbb6b856db2",
+      "company": "Mango",
+      "role": "Multifunctional Sales Associate (24 Hours, Fix Term, Brent Cross)",
+      "location": "Brent Cross, London, United Kingdom"
+    },
+    "60da02e2cbff7e49447e7c4a333e6418": {
+      "id": "60da02e2cbff7e49447e7c4a333e6418",
+      "company": "BMI Healthcare (Circle)",
+      "role": "Housekeeper (bank)",
+      "location": "St Edmunds, United Kingdom"
+    },
+    "d8791c8255b67ebb63f10bd9fdf4846e": {
+      "id": "d8791c8255b67ebb63f10bd9fdf4846e",
+      "company": "Cancer Research UK",
+      "role": "Shop Assistant (crieff)",
+      "location": "Crieff, United Kingdom"
+    },
+    "33d102328c770b811c5c6d6fb2c927a7": {
+      "id": "33d102328c770b811c5c6d6fb2c927a7",
+      "company": "Stagecoach Group",
+      "role": "Qualified Pcv School Bus Driver - Scunthorpe",
+      "location": "Scunthorpe, United Kingdom"
+    },
+    "91bf33d879766f0d6651bb29222c5218": {
+      "id": "91bf33d879766f0d6651bb29222c5218",
+      "company": "Stagecoach Group",
+      "role": "Trainee Pcv School Bus Driver - Scunthorpe",
+      "location": "Scunthorpe, United Kingdom"
+    },
+    "5f3d3c49ed1a2ca86f69ea697622cb06": {
+      "id": "5f3d3c49ed1a2ca86f69ea697622cb06",
+      "company": "Nando's",
+      "role": "Back Of House Nandoca",
+      "location": "Welwyn Garden Centre, United Kingdom"
+    },
+    "37c91dbccdd8262d75cd135deb5f4210": {
+      "id": "37c91dbccdd8262d75cd135deb5f4210",
+      "company": "Anglian Water",
+      "role": "Senior Lifeguard",
+      "location": "Oakham, United Kingdom"
+    },
+    "17a2ab04b1da5017becf6a85a452889f": {
+      "id": "17a2ab04b1da5017becf6a85a452889f",
+      "company": "Nuffield Health",
+      "role": "Housekeeper/domestic Assistant (bank)",
+      "location": "Derby, United Kingdom"
+    },
+    "994405a40c00e1ae2723c8b294add6e1": {
+      "id": "994405a40c00e1ae2723c8b294add6e1",
+      "company": "Nuffield Health",
+      "role": "Front Of House Team Member(bank)",
+      "location": "Rugby, United Kingdom"
+    },
+    "b9be8031392bd21383d7506f183124de": {
+      "id": "b9be8031392bd21383d7506f183124de",
+      "company": "Nuffield Health",
+      "role": "Front Of House Team Member",
+      "location": "Covent Garden, United Kingdom"
+    },
+    "da0b8ac1fa307eeef0075636fdc4fa73": {
+      "id": "da0b8ac1fa307eeef0075636fdc4fa73",
+      "company": "VodafoneThree",
+      "role": "Three - Retail Customer Advisor (norwich Haymarket) - 24 Hours",
+      "location": "Norwich; United Kingdom"
+    },
+    "932b2dd3d930b25dd33619423ccf50fa": {
+      "id": "932b2dd3d930b25dd33619423ccf50fa",
+      "company": "Estée Lauder",
+      "role": "Beauty Advisor - Estée Lauder - Part Time - Boots Retail Store - Londonderry, Ant",
+      "location": "Londonderry, United Kingdom"
+    },
+    "39d21836e3f38609778e518d1d8d4a7c": {
+      "id": "39d21836e3f38609778e518d1d8d4a7c",
+      "company": "Koninglijke BAM Groep NV",
+      "role": "Cleaning Operative",
+      "location": "Crawley; United Kingdom"
+    },
+    "4aa94c8f242ac616ba0ae45886247d9f": {
+      "id": "4aa94c8f242ac616ba0ae45886247d9f",
+      "company": "Greggs",
+      "role": "Team Member Faraday Close Watford, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 27 December, 2026 Posted On 17 December, 2026 Contract Hours 20",
+      "location": "Watford, United Kingdom"
+    },
     "6aa24e17df1d7d7db7777028db955515": {
       "id": "6aa24e17df1d7d7db7777028db955515",
       "company": "M.J. Bale",
       "role": "Part-time Retail Sales Assistant | Jermyn Street, London",
+      "location": "London, United Kingdom"
+    },
+    "15f5532318fe43404b081c9b4b5472af": {
+      "id": "15f5532318fe43404b081c9b4b5472af",
+      "company": "Costa Coffee",
+      "role": "Barista Maestro 20 Hours",
+      "location": "Pavillion 1, United Kingdom"
+    },
+    "d5707a75cdc4b1a4d356194c1d1a4982": {
+      "id": "d5707a75cdc4b1a4d356194c1d1a4982",
+      "company": "Costa Coffee",
+      "role": "Barista Maestro",
+      "location": "Drive Thru, United Kingdom"
+    },
+    "03e8103ea6fdd7adee6ffc8cef0c0b58": {
+      "id": "03e8103ea6fdd7adee6ffc8cef0c0b58",
+      "company": "Marriott International",
+      "role": "Housekeeping Room Attendant [casual] - Sheraton Grand Hotel & Spa Edinburgh",
+      "location": "Edinburgh; United Kingdom"
+    },
+    "0657d9964eb24b3b9df966a59ba0b779": {
+      "id": "0657d9964eb24b3b9df966a59ba0b779",
+      "company": "Iceland Foods",
+      "role": "Retail Assistant",
+      "location": "Skegness, Lincolnshire, United Kingdom"
+    },
+    "3a2618f776a466f6ea1d1d1b47f43737": {
+      "id": "3a2618f776a466f6ea1d1d1b47f43737",
+      "company": "Iceland Foods",
+      "role": "Cleaner (inside M25)",
+      "location": "London, United Kingdom"
+    },
+    "a204136c780c5acfa961ec9a92f5914d": {
+      "id": "a204136c780c5acfa961ec9a92f5914d",
+      "company": "Lidl",
+      "role": "Customer Assistant",
+      "location": "Luton, United Kingdom"
+    },
+    "a35775cb63277367d6fd08eb81f9a76e": {
+      "id": "a35775cb63277367d6fd08eb81f9a76e",
+      "company": "Morrisons",
+      "role": "Customer Assistant - Nights",
+      "location": "Lakeside Parkway, United Kingdom"
+    },
+    "ac25383f1a3e0d4a056c55e5bdb3a3e0": {
+      "id": "ac25383f1a3e0d4a056c55e5bdb3a3e0",
+      "company": "Morrisons",
+      "role": "Customer Assistant - Replenishment",
+      "location": "Clipbush Lane, United Kingdom"
+    },
+    "25fe0ebad3ad22fc04081ea4b8e604c7": {
+      "id": "25fe0ebad3ad22fc04081ea4b8e604c7",
+      "company": "Superdrug",
+      "role": "Retail Supervisor",
+      "location": "Stockton, United Kingdom"
+    },
+    "99c90c82287b58a8cb3a47c4ddd003f7": {
+      "id": "99c90c82287b58a8cb3a47c4ddd003f7",
+      "company": "Twyford Church of England High School",
+      "role": "Teaching Assistant",
+      "location": "Acton, West London, United Kingdom"
+    },
+    "ad1459708e8ab02c5bd0ae1d39a443a0": {
+      "id": "ad1459708e8ab02c5bd0ae1d39a443a0",
+      "company": "The North Face",
+      "role": "Sales Associate - The North Face",
+      "location": "Tewkesbury; United Kingdom"
+    },
+    "6e5c55a28f0e78766d6661c6b71e3de1": {
+      "id": "6e5c55a28f0e78766d6661c6b71e3de1",
+      "company": "Royal Mail",
+      "role": "Postal Delivery Driver (postie)",
+      "location": "Wymondham, United Kingdom"
+    },
+    "440d08538a710c9efa32d368aad0772e": {
+      "id": "440d08538a710c9efa32d368aad0772e",
+      "company": "VF Corporation",
+      "role": "Sales Associate - The North Face",
+      "location": "Tewkesbury; Tewkesbury; United Kingdom"
+    },
+    "2142828dc015084c4e874a5e1b41cdee": {
+      "id": "2142828dc015084c4e874a5e1b41cdee",
+      "company": "Welcome Break, KFC",
+      "role": "Kfc Cook",
+      "location": "Abington, United Kingdom"
+    },
+    "def4125566e671374975bee8f8b783cb": {
+      "id": "def4125566e671374975bee8f8b783cb",
+      "company": "Welcome Break",
+      "role": "Kfc Cook",
+      "location": "Gordano, United Kingdom"
+    },
+    "b12b4ed851e437c4160d6f5c67c7ad59": {
+      "id": "b12b4ed851e437c4160d6f5c67c7ad59",
+      "company": "Anglian Water",
+      "role": "Catering Assistant",
+      "location": "Ipswich; United Kingdom"
+    },
+    "6f7570ecf59c229533e9885c1ea0020a": {
+      "id": "6f7570ecf59c229533e9885c1ea0020a",
+      "company": "Anglian Water",
+      "role": "Lifeguard - Casual",
+      "location": "Ipswich, United Kingdom"
+    },
+    "d62f7e0a627f85aebe538716d9b65319": {
+      "id": "d62f7e0a627f85aebe538716d9b65319",
+      "company": "Alton Water",
+      "role": "Lifeguard",
+      "location": "Ipswich, United Kingdom"
+    },
+    "3b1dba44483ca9f5764226cc3fdd4d87": {
+      "id": "3b1dba44483ca9f5764226cc3fdd4d87",
+      "company": "Eurest",
+      "role": "Catering Assistant",
+      "location": "Medway, GB"
+    },
+    "bfcb8c91215b7d49e058de7d758c725c": {
+      "id": "bfcb8c91215b7d49e058de7d758c725c",
+      "company": "Salomon",
+      "role": "Sales Associate Covent Garden - 40h/week",
       "location": "London, United Kingdom"
     },
     "13e64ee8a60d97e3d00e104c52bb6c48": {
@@ -14,11 +272,29 @@
       "role": "Seasonal Sales Associate | Christmas Temp",
       "location": "Reading, United Kingdom"
     },
-    "b56412451d06503bb91db0622b044035": {
-      "id": "b56412451d06503bb91db0622b044035",
-      "company": "Sports Direct",
-      "role": "General Assistant / Cleaner",
-      "location": "Glasgow, United Kingdom"
+    "0f25132bbabea94fd75be1ec24a42fbb": {
+      "id": "0f25132bbabea94fd75be1ec24a42fbb",
+      "company": "Royal Mail",
+      "role": "Postal Delivery Driver",
+      "location": "Aldershot, United Kingdom"
+    },
+    "4054ac0e580d638eab441a298d5cb8d4": {
+      "id": "4054ac0e580d638eab441a298d5cb8d4",
+      "company": "The Works Stores Ltd",
+      "role": "Retail Sales Assistant - Keyholder",
+      "location": "Uk, United Kingdom"
+    },
+    "5d05bed2922042f1a45bef98c9c0035f": {
+      "id": "5d05bed2922042f1a45bef98c9c0035f",
+      "company": "Entain",
+      "role": "Retail Customer Service",
+      "location": "Banbury, United Kingdom"
+    },
+    "252c10eda446491c925d922922cbe092": {
+      "id": "252c10eda446491c925d922922cbe092",
+      "company": "Halfords Group",
+      "role": "Customer Sales Advisor",
+      "location": "Renfrewshire, United Kingdom"
     },
     "fc97f83f82cb8778d204315b95bc3ff7": {
       "id": "fc97f83f82cb8778d204315b95bc3ff7",
@@ -37,12 +313,6 @@
       "company": "Cancer Research UK",
       "role": "Retail Store Assistant Catterick Garrison Superstore",
       "location": "Catterick Garrison, United Kingdom"
-    },
-    "00ae5316349ab960fcb0dd3980209b0e": {
-      "id": "00ae5316349ab960fcb0dd3980209b0e",
-      "company": "Nando's",
-      "role": "Back Of House Nandoca",
-      "location": "12, United Kingdom"
     },
     "5dd0d201daa94b5bac3a53b5b02b0ee5": {
       "id": "5dd0d201daa94b5bac3a53b5b02b0ee5",
@@ -67,12 +337,6 @@
       "company": "Bupa UK",
       "role": "Housekeeping Assistant",
       "location": "Leeds, United Kingdom"
-    },
-    "6039add5b2ca22dbaf4604d72ccc523e": {
-      "id": "6039add5b2ca22dbaf4604d72ccc523e",
-      "company": "Nuffield Health",
-      "role": "Front Of House Team Member",
-      "location": "Fulham, United Kingdom"
     },
     "8f1b2be15d9db3b1b375fe19d805ac15": {
       "id": "8f1b2be15d9db3b1b375fe19d805ac15",
@@ -104,17 +368,95 @@
       "role": "Warehouse Operative - Sundays",
       "location": "Wemea > United Kingdom > Exeter, United Kingdom"
     },
+    "06238459e594eaf30218bd49abd20d80": {
+      "id": "06238459e594eaf30218bd49abd20d80",
+      "company": "Royal Borough of Greenwich",
+      "role": "Early Years Assistant (fixed-term) - Pound Park Nursery School Pound Park Road, London, United Kingdom Fixed-term Apply By 11 January, 2027 Posted On 17 December, 2026",
+      "location": "London, United Kingdom"
+    },
+    "26cb50874e7741aaf55656eddfb07795": {
+      "id": "26cb50874e7741aaf55656eddfb07795",
+      "company": "Carlisle Support Services",
+      "role": "Security Officer London, United Kingdom 16.89 Part Time Apply By 16 January, 2027 Posted On 17 December, 2026",
+      "location": "London, United Kingdom"
+    },
+    "308ec7f62a9355c8cca08612b8986753": {
+      "id": "308ec7f62a9355c8cca08612b8986753",
+      "company": "Greggs",
+      "role": "Production Team Leader Derby, United Kingdom £13.96 Per Hour Plus Various Premium Payments. Permanent Apply By 16 January, 2027 Posted On 17 December, 2026 Contract Hours 40 Hours Per Week",
+      "location": "Derby, United Kingdom"
+    },
+    "51bbcce856acc75caa0d5c4d2cb2f568": {
+      "id": "51bbcce856acc75caa0d5c4d2cb2f568",
+      "company": "Spire Healthcare",
+      "role": "Bank Housekeeper",
+      "location": "Harpenden, United Kingdom"
+    },
+    "560557cdaedaa8a4b24d488d5028b265": {
+      "id": "560557cdaedaa8a4b24d488d5028b265",
+      "company": "Childbase Partnership",
+      "role": "Nursery Kitchen Assistant St Albans, United Kingdom £25,096.50 Per Annum (pro-rata) | £12.87 Per Hour. Part Time, Permanent Apply By No Expiry Date Posted On 17 December, 2026",
+      "location": "St Albans; United Kingdom"
+    },
+    "5c592c5148ae58fb8fc0b178544cf66c": {
+      "id": "5c592c5148ae58fb8fc0b178544cf66c",
+      "company": "Hilton",
+      "role": "Casual Room Attendant",
+      "location": "Liverpool, United Kingdom"
+    },
+    "66245769e9dc8f20e76b6cc02dc77ef9": {
+      "id": "66245769e9dc8f20e76b6cc02dc77ef9",
+      "company": "Agincare Group",
+      "role": "Weekend Domestic Care Assistant Dorchester, United Kingdom (incl. Northern Ireland) £12.72 Part Time Apply By 16 January, 2027",
+      "location": "Dorchester, United Kingdom"
+    },
+    "83842e25b599c215a850d8e1d18f4e58": {
+      "id": "83842e25b599c215a850d8e1d18f4e58",
+      "company": "Agincare Group",
+      "role": "Care Assistant - Bank Bridgwater, United Kingdom (incl. Northern Ireland) £12.75 Part Time Apply By 16 January, 2027",
+      "location": "Bridgwater, United Kingdom"
+    },
+    "8ec6d7e22059b35a8252e16bafebce6a": {
+      "id": "8ec6d7e22059b35a8252e16bafebce6a",
+      "company": "Aspens Services Ltd",
+      "role": "Cook Woodthorpe, United Kingdom £14.50 Per Hour Zero Hours Apply By 16 January, 2027 Posted On 17 December, 2026",
+      "location": "Woodthorpe, United Kingdom"
+    },
+    "aae3778b4db0c63d748411b33cbaaaab": {
+      "id": "aae3778b4db0c63d748411b33cbaaaab",
+      "company": "Greggs",
+      "role": "Team Member 613 London Road Bridgeton, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 4 January, 2027 Posted On 17 December, 2026 Contract Hours 16",
+      "location": "London Road, Bridgeton, United Kingdom"
+    },
     "b1fc0de868c93b744f2d376221e963d0": {
       "id": "b1fc0de868c93b744f2d376221e963d0",
       "company": "Hilton Worldwide",
       "role": "Casual Room Attendant",
       "location": "Liverpool, United Kingdom"
     },
-    "b512c00e3ab54ff1cedc482a3ec1f5be": {
-      "id": "b512c00e3ab54ff1cedc482a3ec1f5be",
-      "company": "Hilton",
-      "role": "Casual Room Attendant",
-      "location": "York, United Kingdom"
+    "baad49206da6f5837e2f6def5647a816": {
+      "id": "baad49206da6f5837e2f6def5647a816",
+      "company": "Agincare Group",
+      "role": "Bank Support Worker Swindon, Flexible £13.20 Per Hour Part Time Apply By 17 January, 2027",
+      "location": "Swindon, United Kingdom"
+    },
+    "bb764a01497efd740a4d2172fef50535": {
+      "id": "bb764a01497efd740a4d2172fef50535",
+      "company": "Agincare Group",
+      "role": "Bank Support Worker - Children's Residential Home Wimborne, United Kingdom (incl. Northern Ireland) From £14.50ph + Additional For Overnight Shifts Temporary Apply By 16 January, 2027",
+      "location": "Wimborne, United Kingdom"
+    },
+    "bdf43351fb43baea09b30705032c2e6f": {
+      "id": "bdf43351fb43baea09b30705032c2e6f",
+      "company": "Greggs",
+      "role": "Production Operative Derby, United Kingdom £12.91 Per Hour Plus Various Premium Payments (at Age 18). Permanent Apply By 16 January, 2027 Posted On 17 December, 2026 Contract Hours 40 Hours Per Week",
+      "location": "Derby, United Kingdom"
+    },
+    "ec2591048f14636bd38d7c18727dd522": {
+      "id": "ec2591048f14636bd38d7c18727dd522",
+      "company": "Royal Borough of Greenwich",
+      "role": "Send Teaching Assistant - Eltham Church Of England School Roper Street, Eltham, United Kingdom Scale 3.5 - £30,408 Fixed-term Apply By 27 January, 2027 Posted On 17 December, 2026",
+      "location": "Eltham, United Kingdom"
     },
     "26ab4662912a5588ac0dbcdd6ee14fe7": {
       "id": "26ab4662912a5588ac0dbcdd6ee14fe7",
@@ -122,23 +464,11 @@
       "role": "Barista",
       "location": "Heanor, United Kingdom"
     },
-    "292b73379defcbfc11295db82a2c1b4d": {
-      "id": "292b73379defcbfc11295db82a2c1b4d",
-      "company": "Costa Coffee",
-      "role": "Barista Maestro",
-      "location": "Exmouth, United Kingdom"
-    },
     "2124c76eea3578292f1fa268c0f486de": {
       "id": "2124c76eea3578292f1fa268c0f486de",
       "company": "Iceland Foods",
       "role": "Cleaner",
       "location": "Slough, United Kingdom"
-    },
-    "7d656191f7117100b194012a74d73244": {
-      "id": "7d656191f7117100b194012a74d73244",
-      "company": "Iceland Foods",
-      "role": "Retail Assistant",
-      "location": "Preston, Lancashire, United Kingdom"
     },
     "84a4f18631941514239ff3878490a7b9": {
       "id": "84a4f18631941514239ff3878490a7b9",
@@ -157,12 +487,6 @@
       "company": "Iceland Foods",
       "role": "Home Delivery Driver (inside M25)",
       "location": "London, United Kingdom"
-    },
-    "02c438309e1f14c5fc09c59ded517f62": {
-      "id": "02c438309e1f14c5fc09c59ded517f62",
-      "company": "Superdrug",
-      "role": "Retail Supervisor",
-      "location": "Burnley, United Kingdom"
     },
     "a0d992d58cc79f017d78dfa970aba9d9": {
       "id": "a0d992d58cc79f017d78dfa970aba9d9",
@@ -218,11 +542,11 @@
       "role": "Retail Customer Service Assistant - Castlebay",
       "location": "Largs, United Kingdom"
     },
-    "a9ae1b52eb58687468bd4eaff5d3bcf7": {
-      "id": "a9ae1b52eb58687468bd4eaff5d3bcf7",
-      "company": "Greene King",
-      "role": "Cleaner",
-      "location": "Goole, United Kingdom"
+    "82728b8a395fc7c97c5ef2c7cb6cd70a": {
+      "id": "82728b8a395fc7c97c5ef2c7cb6cd70a",
+      "company": "Royal Mail",
+      "role": "Postal Delivery Driver (postie): Halesworth Delivery Office (ip19 8aa)",
+      "location": "Halesworth, United Kingdom"
     },
     "eccd0be95ca270eed2a1401245c1e97d": {
       "id": "eccd0be95ca270eed2a1401245c1e97d",
@@ -254,11 +578,23 @@
       "role": "Sales Assistant",
       "location": "Redruth, United Kingdom"
     },
-    "ddb6b461e761763fd24b3dd1c8684767": {
-      "id": "ddb6b461e761763fd24b3dd1c8684767",
+    "f3b913841db072f26996a152620dbdc2": {
+      "id": "f3b913841db072f26996a152620dbdc2",
+      "company": "Greene King",
+      "role": "Kitchen Assistant",
+      "location": "Eccles, United Kingdom"
+    },
+    "5ded1b7c857f1f77edecb4fcc8b3b994": {
+      "id": "5ded1b7c857f1f77edecb4fcc8b3b994",
       "company": "Royal Mail",
-      "role": "Postal Delivery Driver (postie)",
-      "location": "Nottingham, United Kingdom"
+      "role": "Postal Delivery Driver (postie): Feltham Delivery Office - Tw13 7hh",
+      "location": "Feltham, United Kingdom"
+    },
+    "fa2907bcbf34163b7db65a587c2b8d53": {
+      "id": "fa2907bcbf34163b7db65a587c2b8d53",
+      "company": "Royal Mail",
+      "role": "Parcel Delivery Driver",
+      "location": "Milton Keynes, United Kingdom"
     },
     "636371bcab392ad94a3dfb229fd2b8ad": {
       "id": "636371bcab392ad94a3dfb229fd2b8ad",
@@ -266,17 +602,23 @@
       "role": "Parcel Delivery Driver - Bedford Delivery Office (mk40 1aa)",
       "location": "Bedford, United Kingdom"
     },
+    "e9ffca04362c6cbf7d0fb7c7e3a604eb": {
+      "id": "e9ffca04362c6cbf7d0fb7c7e3a604eb",
+      "company": "Entain",
+      "role": "Retail Customer Service - Weekends & Evenings",
+      "location": "Brentford; United Kingdom"
+    },
     "11ec79c8b07b87771eae77c1214ce215": {
       "id": "11ec79c8b07b87771eae77c1214ce215",
       "company": "Royal Mail",
       "role": "Postal Delivery Driver (postie) Leiston Delivery Office -ip16 4aa",
       "location": "Leiston, United Kingdom"
     },
-    "8bd84d11d9563e90e141eec3879e0a91": {
-      "id": "8bd84d11d9563e90e141eec3879e0a91",
-      "company": "Royal Mail",
-      "role": "Parcel Delivery Driver",
-      "location": "Lymington, United Kingdom"
+    "63bd06507a8fb1402f44db82a8902da5": {
+      "id": "63bd06507a8fb1402f44db82a8902da5",
+      "company": "Greene King",
+      "role": "Kitchen Team Leader",
+      "location": "Chester, United Kingdom"
     },
     "e268118bfc5bd41a5a762ced2c9e614a": {
       "id": "e268118bfc5bd41a5a762ced2c9e614a",
@@ -308,12 +650,6 @@
       "role": "Postal Delivery Driver - Kingston Upon Thames - Kt1 3aw",
       "location": "Kingston Upon Thames, United Kingdom"
     },
-    "b47fd9210533d32ecf63ef652f3268f0": {
-      "id": "b47fd9210533d32ecf63ef652f3268f0",
-      "company": "Royal Mail",
-      "role": "Postal Delivery Driver",
-      "location": "Ipswich, United Kingdom"
-    },
     "6c79ab41a4c06f6c6c8d729485bb5c64": {
       "id": "6c79ab41a4c06f6c6c8d729485bb5c64",
       "company": "Evri",
@@ -338,6 +674,12 @@
       "role": "Retail Sales Associate (kings Road, 24 Hrs Per Week)",
       "location": "London, United Kingdom"
     },
+    "5ab9cbc0c21894aed53f20196cff4449": {
+      "id": "5ab9cbc0c21894aed53f20196cff4449",
+      "company": "Arc’teryx Equipment",
+      "role": "Product Guide (sales Associate) - Part Time (m/f/d) | Edinburgh",
+      "location": "Edinburgh; United Kingdom"
+    },
     "19805e2d5cf8147bb0312d404d0f45a7": {
       "id": "19805e2d5cf8147bb0312d404d0f45a7",
       "company": "Royal Mail",
@@ -356,23 +698,11 @@
       "role": "Postal Delivery Driver (postie) - Stockport Central Delivery Office (sk4 2hq)",
       "location": "Stockport, United Kingdom"
     },
-    "22b454fb81d0ee099ac21c753e2d888f": {
-      "id": "22b454fb81d0ee099ac21c753e2d888f",
-      "company": "Entain",
-      "role": "Retail Customer Service",
-      "location": "London, United Kingdom"
-    },
     "2451090affbbf07b405f86c6c1aef4c2": {
       "id": "2451090affbbf07b405f86c6c1aef4c2",
       "company": "The Works Stores Ltd",
       "role": "Retail Deputy Manager",
       "location": "Uk, United Kingdom"
-    },
-    "2771ce015993cce439ef236d2f00fadd": {
-      "id": "2771ce015993cce439ef236d2f00fadd",
-      "company": "The Works Stores Ltd",
-      "role": "Retail Sales Assistant - Keyholder",
-      "location": "Leeds, United Kingdom"
     },
     "401eff8b85c1ec99a4e3fd9b403429ca": {
       "id": "401eff8b85c1ec99a4e3fd9b403429ca",
@@ -548,6 +878,12 @@
       "role": "Female Support Worker - March March, Cambridgeshire, United Kingdom £13.45 - £13.45 Part Time Apply By 15 January, 2027 Posted On 16 December, 2026",
       "location": "March, Cambridgeshire, United Kingdom"
     },
+    "a3726789a206f1060707d5a627eb971a": {
+      "id": "a3726789a206f1060707d5a627eb971a",
+      "company": "c-i-c",
+      "role": "Support Worker",
+      "location": "Wick, Scotland, United Kingdom"
+    },
     "a91dade06a698a54aa6bde7e60fb4ddc": {
       "id": "a91dade06a698a54aa6bde7e60fb4ddc",
       "company": "Eleanor Lodge",
@@ -559,6 +895,12 @@
       "company": "Aspens Services Ltd",
       "role": "Catering Assistant Ipswich, United Kingdom £12.71 Per Hour Fixed Term Apply By 15 January, 2027 Posted On 16 December, 2026",
       "location": "Ipswich, United Kingdom"
+    },
+    "c10c19abac4c4b82063888c40548c775": {
+      "id": "c10c19abac4c4b82063888c40548c775",
+      "company": "Corpus Christi Catholic Academy Trust",
+      "role": "Cleaner",
+      "location": "Manchester; UK"
     },
     "c5a4d91d6cba6f3e796a81af85c3e736": {
       "id": "c5a4d91d6cba6f3e796a81af85c3e736",
@@ -619,18 +961,6 @@
       "company": "Morrisons",
       "role": "Customer Assistant - Market Street & Cafe",
       "location": "Limebrook Way, United Kingdom"
-    },
-    "437a06b5e99256e0c31569350ad1c9c7": {
-      "id": "437a06b5e99256e0c31569350ad1c9c7",
-      "company": "Primark",
-      "role": "Visual Merchandiser",
-      "location": "Watford; United Kingdom"
-    },
-    "413bcfac9bfbabe75356106807a55626": {
-      "id": "413bcfac9bfbabe75356106807a55626",
-      "company": "Greene King",
-      "role": "Kitchen Assistant",
-      "location": "Chiswick, United Kingdom"
     },
     "a23e6920457a167579ce403f2511799e": {
       "id": "a23e6920457a167579ce403f2511799e",
@@ -902,6 +1232,12 @@
       "role": "Community Health Care Assistant Malmesbury, Malmesbury Primary Care Centre, United Kingdom £25,500 - £27.098 Pro Rata Permanent - Part Time Apply By 10 January, 2027 Posted On 15 December, 2026",
       "location": "Malmesbury, United Kingdom"
     },
+    "a7d0d07f46bfbd29e1bcdcc6fd18f49c": {
+      "id": "a7d0d07f46bfbd29e1bcdcc6fd18f49c",
+      "company": "Manchester City Council",
+      "role": "Teaching Assistant San Level 1",
+      "location": "Manchester, United Kingdom"
+    },
     "b0150cd12f4aa21f1f77bbeb0487d542": {
       "id": "b0150cd12f4aa21f1f77bbeb0487d542",
       "company": "Pinnacle Group",
@@ -962,35 +1298,11 @@
       "role": "Warehouse Operative (selections Start Date January 2027) - Nutts Corner",
       "location": "Nutts Corner, United Kingdom"
     },
-    "324d1cdceceb98efb8b1c7391be61d28": {
-      "id": "324d1cdceceb98efb8b1c7391be61d28",
-      "company": "Iceland Foods",
-      "role": "Cleaner (inside M25)",
-      "location": "London, United Kingdom"
-    },
-    "6c7f4b6feeb6443681e6eb9adcfab769": {
-      "id": "6c7f4b6feeb6443681e6eb9adcfab769",
-      "company": "Lidl",
-      "role": "Customer Assistant",
-      "location": "Southampton, United Kingdom"
-    },
     "a84c2d3cbea224732630d1349337540d": {
       "id": "a84c2d3cbea224732630d1349337540d",
       "company": "Lidl",
       "role": "Cleaner",
       "location": "Southampton, United Kingdom"
-    },
-    "215daede9ab0c7ab429934c81665bc9f": {
-      "id": "215daede9ab0c7ab429934c81665bc9f",
-      "company": "Morrisons",
-      "role": "Customer Assistant - Replenishment",
-      "location": "Triangle Park, United Kingdom"
-    },
-    "3d9144b1e75ffc670ebe474b660583d3": {
-      "id": "3d9144b1e75ffc670ebe474b660583d3",
-      "company": "Morrisons",
-      "role": "Customer Assistant - Nights",
-      "location": "Kensington Place, United Kingdom"
     },
     "f0a5171a0ad60f4adabcc70dc54b6cbe": {
       "id": "f0a5171a0ad60f4adabcc70dc54b6cbe",
@@ -1010,23 +1322,11 @@
       "role": "Uk Sales Assistant (chain 5)",
       "location": "Whitby, United Kingdom"
     },
-    "fcf75a3db583cdc0079f7a7ba53f717c": {
-      "id": "fcf75a3db583cdc0079f7a7ba53f717c",
-      "company": "Mountain Warehouse",
-      "role": "Uk Sales Assistant (chain 1)",
-      "location": "Diss, United Kingdom"
-    },
     "59eae089c1f19c7e5e62dc1ab156bec4": {
       "id": "59eae089c1f19c7e5e62dc1ab156bec4",
       "company": "GRUPO SANTANDER",
       "role": "Customer Experience Advisor | S1 | Retail Banking | Perth",
       "location": "Perth; United Kingdom"
-    },
-    "c2f04314d3842816e0ec5d339247b827": {
-      "id": "c2f04314d3842816e0ec5d339247b827",
-      "company": "Sports Direct",
-      "role": "Cleaner",
-      "location": "Gillingham; United Kingdom"
     },
     "9764430a9d5dea79c0364f7c7c508024": {
       "id": "9764430a9d5dea79c0364f7c7c508024",
@@ -1040,12 +1340,6 @@
       "role": "Retail Customer Service Weekends & Evenings",
       "location": "Manchester, United Kingdom"
     },
-    "245dcd3affffc2464444bf7b27336429": {
-      "id": "245dcd3affffc2464444bf7b27336429",
-      "company": "Greene King",
-      "role": "Kitchen Team Leader",
-      "location": "West Jesmond, Tyne and Wear, United Kingdom"
-    },
     "b83bf7b40968ae63472ed34ec6299fc3": {
       "id": "b83bf7b40968ae63472ed34ec6299fc3",
       "company": "Entain",
@@ -1057,12 +1351,6 @@
       "company": "Costa Coffee",
       "role": "Barista- Part Time Weekends",
       "location": "Harlow, United Kingdom"
-    },
-    "12cd8cdb70730e16879e1dd66afe11bf": {
-      "id": "12cd8cdb70730e16879e1dd66afe11bf",
-      "company": "Royal Mail",
-      "role": "Postal Delivery Driver:eltham Delivery Office (se9 5dd)",
-      "location": "Eltham, London, United Kingdom"
     },
     "386f1119e2af0de73967c2b150917ee3": {
       "id": "386f1119e2af0de73967c2b150917ee3",
@@ -1154,6 +1442,12 @@
       "role": "Cook - Bank Contract Fareham, United Kingdom (incl. Northern Ireland) £13.30 Part Time Apply By 13 January, 2027",
       "location": "Fareham; United Kingdom"
     },
+    "5df20c62fd8829679885ec30349d9502": {
+      "id": "5df20c62fd8829679885ec30349d9502",
+      "company": "careers",
+      "role": "Catering Assistant Thackley Green, Specialist Care Centre, United Kingdom £26427 - £26847 Part Time Apply By 10 January, 2027 Job Posted Date 14 December, 2026",
+      "location": "Thackley Green, United Kingdom"
+    },
     "6636219a8e013e02adbf1ed566766335": {
       "id": "6636219a8e013e02adbf1ed566766335",
       "company": "Greggs",
@@ -1237,12 +1531,6 @@
       "company": "NEXT",
       "role": "Joules Short-term Temporary Sales Assistant - Bristol Cribbs (n136728)",
       "location": "Bristol, United Kingdom"
-    },
-    "fb6c0400e6b1b5cd1c475d731aed2482": {
-      "id": "fb6c0400e6b1b5cd1c475d731aed2482",
-      "company": "c-i-c",
-      "role": "Support Worker",
-      "location": "Tullibody, UK"
     },
     "fb9bcb7ea488a3745e8e9a1b91f3b3a2": {
       "id": "fb9bcb7ea488a3745e8e9a1b91f3b3a2",
@@ -1363,12 +1651,6 @@
       "company": "BMI Healthcare (Circle)",
       "role": "Senior Healthcare Assistant - Outpatients",
       "location": "Droitwich Spa, United Kingdom"
-    },
-    "61ef9dd9b4f085b6314a713cb32f3779": {
-      "id": "61ef9dd9b4f085b6314a713cb32f3779",
-      "company": "Nuffield Health",
-      "role": "Front Of House Team Member(bank)",
-      "location": "Farnham, United Kingdom"
     },
     "b34f809cc11119a2e759babfbafa0afb": {
       "id": "b34f809cc11119a2e759babfbafa0afb",
@@ -1507,12 +1789,6 @@
       "company": "Santander",
       "role": "Customer Experience Consultant | S1 | Retail Banking | Portsmouth",
       "location": "Portsmouth; United Kingdom"
-    },
-    "829c079166294b2124b98f8d8355cb25": {
-      "id": "829c079166294b2124b98f8d8355cb25",
-      "company": "Royal Mail",
-      "role": "Postal Delivery Driver (postie) - Garston Delivery Office (l19 9aa)",
-      "location": "Liverpool, United Kingdom"
     },
     "b519e4e51fc2e4808957b660574684db": {
       "id": "b519e4e51fc2e4808957b660574684db",
@@ -1850,12 +2126,6 @@
       "role": "Warehouse Shift Manager - 6 Month Ftc",
       "location": "Skelmersdale, United Kingdom"
     },
-    "7f250975cd643352c4018c76e04bf5e3": {
-      "id": "7f250975cd643352c4018c76e04bf5e3",
-      "company": "Coach (Tapestry, Inc.)",
-      "role": "Sales Associate",
-      "location": "Cannock, United Kingdom"
-    },
     "a046522b3f2be53846c207a4b7de42ee": {
       "id": "a046522b3f2be53846c207a4b7de42ee",
       "company": "Cancer Research UK",
@@ -2054,35 +2324,11 @@
       "role": "Sales Assistant - Whsmith Norwich Railway",
       "location": "Norwich, United Kingdom"
     },
-    "183e2552c9173347e45e7e50a1d85547": {
-      "id": "183e2552c9173347e45e7e50a1d85547",
-      "company": "Primark",
-      "role": "Retail Assistant",
-      "location": "Ballymena, United Kingdom"
-    },
-    "8b0bc7a07017e451a0385e6c13543edd": {
-      "id": "8b0bc7a07017e451a0385e6c13543edd",
-      "company": "Royal Mail",
-      "role": "Postal Delivery Driver (postie) - Kings Norton Delivery Office",
-      "location": "Redditch, United Kingdom"
-    },
-    "11daf6092cbe3765a9925448a02b2fb1": {
-      "id": "11daf6092cbe3765a9925448a02b2fb1",
-      "company": "Entain",
-      "role": "Stadia - Cleaner",
-      "location": "Hove; United Kingdom"
-    },
     "5a9305b9d332462b1504cee97b11ab34": {
       "id": "5a9305b9d332462b1504cee97b11ab34",
       "company": "Serco Leisure",
       "role": "Sales Advisor",
       "location": "Milton Keynes, United Kingdom"
-    },
-    "4084d4cff05b97468fe1fb651ec89732": {
-      "id": "4084d4cff05b97468fe1fb651ec89732",
-      "company": "Entain",
-      "role": "Retail Customer Service - Weekends & Evenings",
-      "location": "Croydon; United Kingdom"
     },
     "ca5845b60fba7a6a520a4227d801e644": {
       "id": "ca5845b60fba7a6a520a4227d801e644",
@@ -2185,6 +2431,12 @@
       "company": "Agincare Group",
       "role": "Bank Support Worker Waking Nights - Children's Residential Home Wimborne, United Kingdom (incl. Northern Ireland) From £14.50ph + Additional For Overnight Shifts Temporary Apply By 8 January, 2027",
       "location": "Wimborne, United Kingdom"
+    },
+    "4c9e412075f03e3fde0db3973fd97cf8": {
+      "id": "4c9e412075f03e3fde0db3973fd97cf8",
+      "company": "Marshall Motor Group",
+      "role": "Cashier Administrator",
+      "location": "Peterborough, United Kingdom"
     },
     "4fe31ddc14e7194680523b529c6db124": {
       "id": "4fe31ddc14e7194680523b529c6db124",
@@ -2306,23 +2558,11 @@
       "role": "Retail Associate (athlete) Pt - Temp - 8h - Portsmouth",
       "location": "Portsmouth, United Kingdom"
     },
-    "489257c62b59f4e47de3f26ea197c7ef": {
-      "id": "489257c62b59f4e47de3f26ea197c7ef",
-      "company": "Mountain Warehouse",
-      "role": "Uk Sales Assistant (chain 2)",
-      "location": "Aviemore, United Kingdom"
-    },
     "3eb904882cff3d1d787177a2db7ffae0": {
       "id": "3eb904882cff3d1d787177a2db7ffae0",
       "company": "Best Buy",
       "role": "Assistant Manager - Retail Store - Oxford",
       "location": "Oxford, United Kingdom"
-    },
-    "1eb9338e46e5665f62b18cde87a7ef9b": {
-      "id": "1eb9338e46e5665f62b18cde87a7ef9b",
-      "company": "Eurest",
-      "role": "Catering Assistant",
-      "location": "Salford, GB"
     },
     "746f976f59e49c88cfeed6b1e9ef5da7": {
       "id": "746f976f59e49c88cfeed6b1e9ef5da7",
@@ -2528,12 +2768,6 @@
       "role": "Qualified Nursery Practitioner (lunch Cover) Hemel Hempstead, United Kingdom £13.00–£15.59 Per Hour. Part Time, Permanent Apply By No Expiry Date Posted On 8 December, 2026",
       "location": "Hemel Hempstead, United Kingdom"
     },
-    "b0bab7ff2b70a1f437515c74274cd384": {
-      "id": "b0bab7ff2b70a1f437515c74274cd384",
-      "company": "Greggs",
-      "role": "Team Member Saltbox Road Bognor Regis, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 10 December, 2026 Posted On 8 December, 2026 Contract Hours 6",
-      "location": "Bognor Regis, United Kingdom"
-    },
     "ba6da280e3cf5a95938e4d6f91457b9a": {
       "id": "ba6da280e3cf5a95938e4d6f91457b9a",
       "company": "Agincare Group",
@@ -2564,12 +2798,6 @@
       "role": "Catering Assistant Birkenshaw, United Kingdom £12.71 - £12.71 Part Time Apply By 7 January, 2027 Posted On 8 December, 2026",
       "location": "Birkenshaw, United Kingdom"
     },
-    "e19b246baae0b89a502e7e820fee556f": {
-      "id": "e19b246baae0b89a502e7e820fee556f",
-      "company": "Greggs",
-      "role": "Team Member Gibside Way Gateshead, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 13 December, 2026 Posted On 8 December, 2026 Contract Hours 8",
-      "location": "Gateshead, United Kingdom"
-    },
     "e472e7f396f403f5a435e3a073dbdf86": {
       "id": "e472e7f396f403f5a435e3a073dbdf86",
       "company": "Childbase Partnership",
@@ -2581,12 +2809,6 @@
       "company": "Carlisle Support Services",
       "role": "Security Officer (days) Liverpool, United Kingdom £13.47 - £13.47 Part Time Apply By 7 January, 2027 Posted On 8 December, 2026",
       "location": "Liverpool, United Kingdom"
-    },
-    "f41158a2e42f875f8f307389410eee07": {
-      "id": "f41158a2e42f875f8f307389410eee07",
-      "company": "Greggs",
-      "role": "Team Member Gibside Way Gateshead, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 13 December, 2026 Posted On 8 December, 2026 Contract Hours 20",
-      "location": "Gateshead, United Kingdom"
     },
     "44510d24e12213dd9573233cc4724c59": {
       "id": "44510d24e12213dd9573233cc4724c59",
@@ -2659,12 +2881,6 @@
       "company": "Live Nation Entertainment",
       "role": "Bartender - Vibrant Music Hall",
       "location": "Waukee, IA, United Kingdom"
-    },
-    "0336257f93147b10a1cd624198de556e": {
-      "id": "0336257f93147b10a1cd624198de556e",
-      "company": "Halfords Group",
-      "role": "Customer Sales Advisor",
-      "location": "Cumbria, United Kingdom"
     },
     "29708cc11938f99db1537080db07cab1": {
       "id": "29708cc11938f99db1537080db07cab1",
@@ -2762,12 +2978,6 @@
       "role": "Support Worker - Coalville (le67) Coalville, United Kingdom £13 - £13 Part Time Apply By 6 January, 2027 Posted On 7 December, 2026",
       "location": "Coalville, United Kingdom"
     },
-    "c0e3f49fd30b3ee5ead24cb349cf1152": {
-      "id": "c0e3f49fd30b3ee5ead24cb349cf1152",
-      "company": "Agincare Group",
-      "role": "Senior Care Assistant Frome, United Kingdom (incl. Northern Ireland) £13.46 Part Time Apply By 6 January, 2027",
-      "location": "Frome, United Kingdom"
-    },
     "e7daac0447a5142c175f3f20cb4e21c7": {
       "id": "e7daac0447a5142c175f3f20cb4e21c7",
       "company": "HCRG Care Group",
@@ -2828,23 +3038,11 @@
       "role": "Barista Lincoln Valentine",
       "location": "Lincoln, United Kingdom"
     },
-    "9ddf2aa1a986c752a03f55aa475b4fcc": {
-      "id": "9ddf2aa1a986c752a03f55aa475b4fcc",
-      "company": "Sanctuary Housing Association",
-      "role": "Housekeeping Assistant",
-      "location": "Worcester, United Kingdom"
-    },
     "55d77647c9863f864f9753c9edf35cba": {
       "id": "55d77647c9863f864f9753c9edf35cba",
       "company": "Estée Lauder",
       "role": "Mac - Boots Swansea - 10 Hour/2day - Retail Artist",
       "location": "Swansea; United Kingdom"
-    },
-    "3dd03e2de15afeedc254e4890193595b": {
-      "id": "3dd03e2de15afeedc254e4890193595b",
-      "company": "Beyond Yoga",
-      "role": "Seasonal Sales Assistant",
-      "location": "Cardiff, United Kingdom"
     },
     "3ea515688dff5e08fa052cce66e9a56a": {
       "id": "3ea515688dff5e08fa052cce66e9a56a",
@@ -2876,12 +3074,6 @@
       "role": "Overnight Cleaner",
       "location": "Bluewater, United Kingdom"
     },
-    "1a073c5a3732121a5a0ce494bbf800e6": {
-      "id": "1a073c5a3732121a5a0ce494bbf800e6",
-      "company": "BMI Healthcare (Circle)",
-      "role": "Housekeeper (bank)",
-      "location": "Harrow, United Kingdom"
-    },
     "9b5a65af3b7d756cd747e35711b13282": {
       "id": "9b5a65af3b7d756cd747e35711b13282",
       "company": "BMI Healthcare (Circle)",
@@ -2893,12 +3085,6 @@
       "company": "Nuffield Health",
       "role": "Healthcare Assistant - Ward",
       "location": "Wolverhampton, United Kingdom"
-    },
-    "644cce5f5e03a33276078c2c4438d325": {
-      "id": "644cce5f5e03a33276078c2c4438d325",
-      "company": "Agincare Group",
-      "role": "Bank Female Care Assistant Thirsk, United Kingdom (incl. Northern Ireland) £12.75 Part Time Apply By 3 January, 2027",
-      "location": "Thirsk, United Kingdom"
     },
     "737b1e9992fdcb0cec6d4c6b2b2f80a3": {
       "id": "737b1e9992fdcb0cec6d4c6b2b2f80a3",
@@ -2990,12 +3176,6 @@
       "role": "Sales Associate (part Time - 16 Hours) - Fenwicks Bracknell",
       "location": "Bracknell, United Kingdom"
     },
-    "a891fb3eb275ded2af131c54c1f41ffc": {
-      "id": "a891fb3eb275ded2af131c54c1f41ffc",
-      "company": "Sanctuary Housing Association",
-      "role": "Catering Assistant",
-      "location": "Birmingham, United Kingdom"
-    },
     "c49ced2d5a7c4eb099e175051448d4d1": {
       "id": "c49ced2d5a7c4eb099e175051448d4d1",
       "company": "WH Smith",
@@ -3061,12 +3241,6 @@
       "company": "Gray Healthcare Ltd",
       "role": "Temporary Support Worker Lincoln , United Kingdom £13.60 Permanent Apply By 31 December, 2026 Posted On 4 December, 2026",
       "location": "Bourne, Lincolnshire, United Kingdom"
-    },
-    "2abd500cffcf9cef33579111e9c25cdf": {
-      "id": "2abd500cffcf9cef33579111e9c25cdf",
-      "company": "NEXT",
-      "role": "Joules Sales Assistant - Spalding Outlet (n136261)",
-      "location": "Spalding, United Kingdom"
     },
     "33b67768886f8a221f4f120912a9b971": {
       "id": "33b67768886f8a221f4f120912a9b971",
@@ -3170,12 +3344,6 @@
       "role": "Relief Retail Security Officer Huddersfield, United Kingdom £14.15 - £14.15 Part Time Apply By 3 January, 2027 Posted On 4 December, 2026",
       "location": "Huddersfield, United Kingdom"
     },
-    "c6b9156dd88c15ec0a830b291756f021": {
-      "id": "c6b9156dd88c15ec0a830b291756f021",
-      "company": "Agincare Group",
-      "role": "Care Assistant Weymouth, United Kingdom (incl. Northern Ireland) Up To £13.70 Part Time Apply By 3 January, 2027",
-      "location": "Weymouth, United Kingdom; Northern Ireland"
-    },
     "ee63602751cc3a6651e7bdd546fda495": {
       "id": "ee63602751cc3a6651e7bdd546fda495",
       "company": "HCRG Care Group",
@@ -3277,12 +3445,6 @@
       "company": "Pinnacle Group",
       "role": "Cleaner Laindon £12.71 - £12.71 Temporary Apply By 7 January, 2027 Posted On 3 December, 2026",
       "location": "Laindon, United Kingdom"
-    },
-    "6455ee2e257c7b4b9f53127222b70580": {
-      "id": "6455ee2e257c7b4b9f53127222b70580",
-      "company": "Victoria’s Secret UK & IRE",
-      "role": "Vs Seasonal Sales Associate - V S Oxford Street (n136236)",
-      "location": "London, United Kingdom"
     },
     "780f10a00cb403ee8acab071f492589f": {
       "id": "780f10a00cb403ee8acab071f492589f",
@@ -3397,18 +3559,6 @@
       "company": "Koninklijke BAM Groep NV",
       "role": "Cleaning Supervisor",
       "location": "Bromsgrove, Worcestershire, United Kingdom"
-    },
-    "793543a80f7cad8574d50cefa9b1a495": {
-      "id": "793543a80f7cad8574d50cefa9b1a495",
-      "company": "Penguin Random House",
-      "role": "Digital Distribution Manager (12m Ftc)",
-      "location": "London, United Kingdom"
-    },
-    "936ac48d70e83ea0eb1492b545200ed5": {
-      "id": "936ac48d70e83ea0eb1492b545200ed5",
-      "company": "Nike Digital",
-      "role": "Retail Assistant (temp Athlete) - Ft 40hrs York",
-      "location": "York, United Kingdom"
     },
     "1c16863e3c4c46c31c9d3714b7207334": {
       "id": "1c16863e3c4c46c31c9d3714b7207334",
@@ -3572,12 +3722,6 @@
       "role": "Part Time Collection Driver | Dartford",
       "location": "Dartford, United Kingdom"
     },
-    "40d60ce120770e2977922197dc731573": {
-      "id": "40d60ce120770e2977922197dc731573",
-      "company": "Sanctuary Housing Association",
-      "role": "Housekeeping Supervisor",
-      "location": "Birmingham, United Kingdom"
-    },
     "5bdbd591164458c02f1e44cdb21a8b74": {
       "id": "5bdbd591164458c02f1e44cdb21a8b74",
       "company": "Estée Lauder",
@@ -3685,6 +3829,12 @@
       "company": "John Burns Primary School",
       "role": "Breakfast Care Assistant/teaching Assistant - John Burns Primary School Greater London, United Kingdom £22,473 Per Annum Term Time Apply By 30 December, 2026 Posted On 30 November, 2026",
       "location": "London, United Kingdom"
+    },
+    "85cd8fe2f0975baa922ee61ada53859d": {
+      "id": "85cd8fe2f0975baa922ee61ada53859d",
+      "company": "Coach (Tapestry, Inc.)",
+      "role": "Sales Associate",
+      "location": "Gretna, United Kingdom"
     },
     "97b260540abac9259da994ed9c2d382c": {
       "id": "97b260540abac9259da994ed9c2d382c",
@@ -3926,6 +4076,12 @@
       "role": "School Cleaner Slough, United Kingdom £8579.25 - £8579.25 Permanent Apply By 1 January, 2027 Posted On 30 November, 2026",
       "location": "Slough; United Kingdom"
     },
+    "622fff4e305d922287f8b0bb92afaa93": {
+      "id": "622fff4e305d922287f8b0bb92afaa93",
+      "company": "Marriott International",
+      "role": "F&b Service Expert (casual Waiter)",
+      "location": "London, United Kingdom"
+    },
     "659603cb5e7dc19179bd0a5d8e8b0b6f": {
       "id": "659603cb5e7dc19179bd0a5d8e8b0b6f",
       "company": "The Brandon Trust",
@@ -4070,6 +4226,12 @@
       "role": "Housekeeping Attendant Part-time",
       "location": "Knutsford, Cheshire, United Kingdom"
     },
+    "55a060d1d4f388b5b24a3db3cfa8aa20": {
+      "id": "55a060d1d4f388b5b24a3db3cfa8aa20",
+      "company": "Sports Direct",
+      "role": "General Assistant / Cleaner",
+      "location": "Bristol, United Kingdom"
+    },
     "1bbcd889aca353cf59e20668386e05fc": {
       "id": "1bbcd889aca353cf59e20668386e05fc",
       "company": "Sofitel Sydney Wentworth",
@@ -4099,12 +4261,6 @@
       "company": "HUGO BOSS AG",
       "role": "Sales Associate (part Time - 32 Hours) - Cardiff",
       "location": "Cardiff; United Kingdom"
-    },
-    "258762e0eb559508fa08da8e81e8f42a": {
-      "id": "258762e0eb559508fa08da8e81e8f42a",
-      "company": "Junior Adventures Group",
-      "role": "Childcare Breakfast & After School Club Deputy Manager - Bradford-upon-avon Ba15",
-      "location": "Bradford On Avon, United Kingdom"
     },
     "7361f8b2fe08a1ae37cb7369c7f79f19": {
       "id": "7361f8b2fe08a1ae37cb7369c7f79f19",
@@ -4435,12 +4591,6 @@
       "company": "BMI Healthcare (Circle)",
       "role": "Healthcare Assistant - Wards/day Case (bank)",
       "location": "Reading, United Kingdom"
-    },
-    "055caaff8b7c2d1425040a81d63f58af": {
-      "id": "055caaff8b7c2d1425040a81d63f58af",
-      "company": "Stagecoach Group",
-      "role": "Cleaner - Hourly",
-      "location": "Barrow, IN, United Kingdom"
     },
     "0bc264b3fccf14fd6f8fb9ecb1fdf8c5": {
       "id": "0bc264b3fccf14fd6f8fb9ecb1fdf8c5",
@@ -5150,18 +5300,6 @@
       "role": "Barista Maestro Pt 12hrs Station Mk",
       "location": "United Kingdom"
     },
-    "c317c04881eb6eb3d33c838a03048655": {
-      "id": "c317c04881eb6eb3d33c838a03048655",
-      "company": "Witherslack Group",
-      "role": "Children's Residential Support Worker",
-      "location": "Westbury, United Kingdom"
-    },
-    "a4f2bf78ce43779809354dd013ca8443": {
-      "id": "a4f2bf78ce43779809354dd013ca8443",
-      "company": "Nuffield Health",
-      "role": "Healthcare Assistant / Support Worker - Ward (bank)",
-      "location": "Cheltenham, United Kingdom"
-    },
     "91d6891614381c01f33975af9894d77f": {
       "id": "91d6891614381c01f33975af9894d77f",
       "company": "Harrods",
@@ -5185,12 +5323,6 @@
       "company": "Estée Lauder",
       "role": "Aveda Advisor - Aveda - Part Time - Liberty Retail Store - London, Ukm",
       "location": "London, United Kingdom"
-    },
-    "de48a64b592b8b5e9ce5b01cd0dddbe2": {
-      "id": "de48a64b592b8b5e9ce5b01cd0dddbe2",
-      "company": "Estée Lauder",
-      "role": "Beauty Advisor- Estée Lauder -part Time-uk.londonderry.boots.retail Store-londonderry,antrim",
-      "location": "Londonderry, United Kingdom"
     },
     "b54ee926ae2b8a22744e861906bcda8b": {
       "id": "b54ee926ae2b8a22744e861906bcda8b",
@@ -5233,12 +5365,6 @@
       "company": "HUGO BOSS AG",
       "role": "Sales Associate (8 Hours) - Cheshire Oaks",
       "location": "Cheshire Oaks, United Kingdom"
-    },
-    "5f564c03dc77922ecb7b10722501f3af": {
-      "id": "5f564c03dc77922ecb7b10722501f3af",
-      "company": "Travelex",
-      "role": "Retail Sales Assistant",
-      "location": "Manchester, United Kingdom"
     },
     "a6f9113fd72b64f81b1117f9ccbb08bf": {
       "id": "a6f9113fd72b64f81b1117f9ccbb08bf",
@@ -5317,12 +5443,6 @@
       "company": "Skechers U.S.A., Inc",
       "role": "Part Time Sales Associate Merthyr",
       "location": "Cyfarthfa, United Kingdom"
-    },
-    "bf48d921f118309fd664101490e7c1c7": {
-      "id": "bf48d921f118309fd664101490e7c1c7",
-      "company": "Bupa UK",
-      "role": "Housekeeping Assistant – Bank",
-      "location": "King Edward VII Hospital, United Kingdom"
     },
     "05788f5b24fd3f8a144a3224f51436f0": {
       "id": "05788f5b24fd3f8a144a3224f51436f0",
@@ -5791,12 +5911,6 @@
       "company": "Spire Healthcare",
       "role": "Private Patient Sales Advisor Ftc",
       "location": "Brentwood, Essex, United Kingdom"
-    },
-    "210ec9194cfd07cee4c008af04c46e5e": {
-      "id": "210ec9194cfd07cee4c008af04c46e5e",
-      "company": "Spire Healthcare",
-      "role": "Bank Housekeeper",
-      "location": "Reading, Berkshire, United Kingdom"
     },
     "0d749721f92555bfa90dacba54090b7d": {
       "id": "0d749721f92555bfa90dacba54090b7d",
@@ -6650,6 +6764,12 @@
       "role": "Relief Support Worker - West Bridgford",
       "location": "West Bridgford, United Kingdom"
     },
+    "d8b4adf81519d1c13af2d2f10a0816c5": {
+      "id": "d8b4adf81519d1c13af2d2f10a0816c5",
+      "company": "Sanctuary Housing Association",
+      "role": "Catering Assistant",
+      "location": "Oxford, United Kingdom"
+    },
     "2ac6b455ce288289b8f648d09707b0f0": {
       "id": "2ac6b455ce288289b8f648d09707b0f0",
       "company": "Costa Coffee",
@@ -7436,12 +7556,6 @@
       "role": "Barista Carr St Ipswich 18h Christmas Period",
       "location": "Ipswich, United Kingdom"
     },
-    "99df6c440fe80bd74d0e2aeedcf7c716": {
-      "id": "99df6c440fe80bd74d0e2aeedcf7c716",
-      "company": "Costa Coffee",
-      "role": "Pt Barista",
-      "location": "Hounslow, United Kingdom"
-    },
     "a2750cb5709af5500271c95d7520d32a": {
       "id": "a2750cb5709af5500271c95d7520d32a",
       "company": "Costa Coffee",
@@ -7652,12 +7766,6 @@
       "role": "Barista Fix Term",
       "location": "Redditch, United Kingdom"
     },
-    "04b0900b31c1d04e9235d86f38f18bc7": {
-      "id": "04b0900b31c1d04e9235d86f38f18bc7",
-      "company": "The North Face",
-      "role": "Sales Associate - The North Face",
-      "location": "Clarks Village, Somerset, United Kingdom"
-    },
     "19c387a0581b6aea9ab8a935a33f96be": {
       "id": "19c387a0581b6aea9ab8a935a33f96be",
       "company": "Vodafone",
@@ -7676,12 +7784,6 @@
       "role": "Seasonal Sales Associate | Christmas",
       "location": "Kingston, United Kingdom"
     },
-    "6972245762207a39799b8a169ce9e169": {
-      "id": "6972245762207a39799b8a169ce9e169",
-      "company": "Fast Retailing",
-      "role": "Temporary Sales Assistant - Uniqlo Grand Arcade",
-      "location": "Cambridge, United Kingdom"
-    },
     "62f6e3efc266af4c66b48140c05c3e59": {
       "id": "62f6e3efc266af4c66b48140c05c3e59",
       "company": "Evri",
@@ -7693,6 +7795,12 @@
       "company": "BMI Healthcare (Circle)",
       "role": "Healthcare Assistant - Oncology (bank)",
       "location": "Great Missenden, United Kingdom"
+    },
+    "81250795fc311054d3f82f4478723461": {
+      "id": "81250795fc311054d3f82f4478723461",
+      "company": "Stagecoach Group",
+      "role": "Cleaner - Hourly",
+      "location": "Worksop, Nottinghamshire, United Kingdom"
     },
     "14db8e4800d43fda332376b93a56670a": {
       "id": "14db8e4800d43fda332376b93a56670a",
@@ -7873,252 +7981,6 @@
       "company": "Revlon",
       "role": "Visual Merchandising Coordinator - Prestige",
       "location": "London, United Kingdom"
-    },
-    "3a40a5923363a835263ce6c394d80fe4": {
-      "id": "3a40a5923363a835263ce6c394d80fe4",
-      "company": "Mountain Warehouse",
-      "role": "Sales Assistant",
-      "location": "Omagh, Northern Ireland, GB"
-    },
-    "01ae376d64879f503cfcc31f0ede9e3c": {
-      "id": "01ae376d64879f503cfcc31f0ede9e3c",
-      "company": "Agincare Group",
-      "role": "Bank Cook High Wycombe, United Kingdom (incl. Northern Ireland) £15.00 Part Time Apply By 4 December, 2026",
-      "location": "High Wycombe, Buckinghamshire, United Kingdom"
-    },
-    "0e3e9ef4823a4c2f5ea4c48bd2a2167d": {
-      "id": "0e3e9ef4823a4c2f5ea4c48bd2a2167d",
-      "company": "Dunelm Careers",
-      "role": "Seasonal Sales Assistant",
-      "location": "All Locations, GB"
-    },
-    "0f9c1b6fb731df075b750503ed16be88": {
-      "id": "0f9c1b6fb731df075b750503ed16be88",
-      "company": "dorsetcouncil",
-      "role": "Teaching Assistant G5 - Pamphill First School",
-      "location": "Pamphill, Dorset, United Kingdom"
-    },
-    "10afd1e81e06ea7493d1bb26674e217e": {
-      "id": "10afd1e81e06ea7493d1bb26674e217e",
-      "company": "Cencora",
-      "role": "Warehouse Operative",
-      "location": "Belfast, United Kingdom"
-    },
-    "1359cee75ab4384d90e788de7ab434be": {
-      "id": "1359cee75ab4384d90e788de7ab434be",
-      "company": "Hilton Worldwide",
-      "role": "Casual Housekeeping Floor Supervisor",
-      "location": "Brighton, United Kingdom"
-    },
-    "1eb36c246bd4d60767e8770ae5d9a001": {
-      "id": "1eb36c246bd4d60767e8770ae5d9a001",
-      "company": "Agincare Group",
-      "role": "Bank Kitchen Assistant Dursley , United Kingdom (incl. Northern Ireland) £13.30 Part Time Apply By 4 December, 2026",
-      "location": "Dursley, United Kingdom"
-    },
-    "2138f33668f3efd97503e2315a67b340": {
-      "id": "2138f33668f3efd97503e2315a67b340",
-      "company": "Speedy Asset Services Ltd",
-      "role": "Driver Category C Erith, United Kingdom Competitive Fixed Term Apply By 4 December, 2026 Posted On 4 November, 2026",
-      "location": "Erith, United Kingdom"
-    },
-    "27b4444b2b335dd323d83e16620fdfe7": {
-      "id": "27b4444b2b335dd323d83e16620fdfe7",
-      "company": "Turning Point",
-      "role": "Peer Support Worker Mansfield, United Kingdom £24,773 (£12.84 Per Hour) Part Time Apply By 18 November, 2026 Posted On 4 November, 2026",
-      "location": "Mansfield, United Kingdom"
-    },
-    "485860b2ac7f31f80397f91e874668d6": {
-      "id": "485860b2ac7f31f80397f91e874668d6",
-      "company": "Aspens Services Ltd",
-      "role": "Catering Assistant Castle Vale, Birmingham, United Kingdom £12.71 Per Hour Zero Hours Apply By 8 January, 2027 Posted On 4 November, 2026",
-      "location": "Birmingham, United Kingdom"
-    },
-    "507bd5dace603cbb260bd851647d632d": {
-      "id": "507bd5dace603cbb260bd851647d632d",
-      "company": "The Brandon Trust",
-      "role": "Support Worker - Shirehampton Bristol, United Kingdom £12.71-£12.87 Permanent Part-time Apply By 4 December, 2026 Posted On 4 November, 2026",
-      "location": "Bristol, GB"
-    },
-    "6dfe719955d401a044e3f1fc0d348668": {
-      "id": "6dfe719955d401a044e3f1fc0d348668",
-      "company": "Agincare Group",
-      "role": "Teaching Assistant Fareham, United Kingdom (incl. Northern Ireland) £23649.50 Per Year (pro Rated) Part Time Apply By 4 December, 2026",
-      "location": "Fareham, United Kingdom"
-    },
-    "9e4e37e7339d845f6b94d962e47ecfc1": {
-      "id": "9e4e37e7339d845f6b94d962e47ecfc1",
-      "company": "Aspens Services Ltd",
-      "role": "Chef Manager Cubert, United Kingdom £14 Per Hour Fixed Term Apply By 4 December, 2026 Posted On 4 November, 2026",
-      "location": "Cubert, United Kingdom"
-    },
-    "b5135d1361b8c6ef4a2f93d21d668b7e": {
-      "id": "b5135d1361b8c6ef4a2f93d21d668b7e",
-      "company": "Agincare Group",
-      "role": "Care Assistant - Female Only - Driver Only Basingstoke , United Kingdom (incl. Northern Ireland) Up To £13.40 Part Time Apply By 4 December, 2026",
-      "location": "Basingstoke, United Kingdom"
-    },
-    "b99f8cfdbb5c47257c938ac44c74e463": {
-      "id": "b99f8cfdbb5c47257c938ac44c74e463",
-      "company": "The Ivy Collection",
-      "role": "Bartender",
-      "location": "Harrogate, North Yorkshire, GB"
-    },
-    "d29df2bbc643128c8af9947470c8e068": {
-      "id": "d29df2bbc643128c8af9947470c8e068",
-      "company": "dorsetcouncil",
-      "role": "Teaching Assistant G5 - St John's First School",
-      "location": "All Locations, GB"
-    },
-    "de469c93ec09d2d543239e464e18aecb": {
-      "id": "de469c93ec09d2d543239e464e18aecb",
-      "company": "dorsetcouncil",
-      "role": "Teaching Assistant Level 2 At Moordown St John's Ce Primary School",
-      "location": "Bournemouth, Dorset, GB"
-    },
-    "e9b93983a14c2fbf835e28e2e8627f23": {
-      "id": "e9b93983a14c2fbf835e28e2e8627f23",
-      "company": "dorsetcouncil",
-      "role": "Childcare Supervisor For Wrap Around Care: St Ives Primary School",
-      "location": "St Ives, England, United Kingdom"
-    },
-    "f771e3a75d30c53b3ea37612987634b2": {
-      "id": "f771e3a75d30c53b3ea37612987634b2",
-      "company": "Aspens Services Ltd",
-      "role": "Catering Assistant Castle Vale, Birmingham, United Kingdom £12.71 Per Hour Part Time Apply By 4 December, 2026 Posted On 4 November, 2026",
-      "location": "Birmingham, United Kingdom"
-    },
-    "f83889797481ce428fd69cf51c52eb0c": {
-      "id": "f83889797481ce428fd69cf51c52eb0c",
-      "company": "sb-fm",
-      "role": "Cleaning Supervisor",
-      "location": "London, W4 2SX, United Kingdom"
-    },
-    "f9c4beaef51f919d7ef63d77b6855deb": {
-      "id": "f9c4beaef51f919d7ef63d77b6855deb",
-      "company": "Turning Point",
-      "role": "Night Youth Support Worker Leyland, United Kingdom £26,779 Per Annum Part Time Apply By 30 November, 2026 Posted On 4 November, 2026",
-      "location": "Leyland, United Kingdom"
-    },
-    "88b3b33a02a574cabae293dfbdcfaaa5": {
-      "id": "88b3b33a02a574cabae293dfbdcfaaa5",
-      "company": "Greene King",
-      "role": "Part-time Team Leader - Please Read Job Description",
-      "location": "Fenay Bridge, United Kingdom"
-    },
-    "04347acf876a38a35c7ee9149186551d": {
-      "id": "04347acf876a38a35c7ee9149186551d",
-      "company": "Iceland Foods",
-      "role": "Home Delivery Driver - Didcot",
-      "location": "Didcot, Oxfordshire, GB"
-    },
-    "44ffe0549efbf75da5d8096775ba4e41": {
-      "id": "44ffe0549efbf75da5d8096775ba4e41",
-      "company": "Mango",
-      "role": "Multifunctional Sales Associate (16 Hours, Fix Term, White City Teen)",
-      "location": "White City, United Kingdom"
-    },
-    "834f8776804cb070c2ab480e7b3bcbea": {
-      "id": "834f8776804cb070c2ab480e7b3bcbea",
-      "company": "Mango",
-      "role": "Multifunctional Sales Associate (20 Hours, Fix Term, Stratford)",
-      "location": "London, United Kingdom"
-    },
-    "6ca8e6e6de6d33086fb9fcafbfc19437": {
-      "id": "6ca8e6e6de6d33086fb9fcafbfc19437",
-      "company": "IOLLA Ltd",
-      "role": "Retail Assistant - Optical Stylist (10 Hour Contract)part-timegreat Western Road",
-      "location": "Glasgow, GB"
-    },
-    "5ec523f9d1b474cc07f8d2036cd42e67": {
-      "id": "5ec523f9d1b474cc07f8d2036cd42e67",
-      "company": "Head Medical",
-      "role": "Healthcare Support Worker (Operating Theatres)",
-      "location": "South Lanarkshire, Scotland, GB"
-    },
-    "bb0ed322926e24b15bedce74b9d604f7": {
-      "id": "bb0ed322926e24b15bedce74b9d604f7",
-      "company": "Radfield Home Care",
-      "role": "Home Care Assistant - Horsham Area",
-      "location": "Horsham, West Sussex, United Kingdom; Crawley, West Sussex, United Kingdom; Reigate, West Sussex, United Kingdom"
-    },
-    "ef52bdeef2751762b31c5bbb2ef58864": {
-      "id": "ef52bdeef2751762b31c5bbb2ef58864",
-      "company": "Radfield Home Care",
-      "role": "Home Care Assistant *weekend And / Or Evening Hours*",
-      "location": "Crawley, West Sussex, GB; Reigate, West Sussex, GB"
-    },
-    "0c46e3b83850c34b8fbc278c6d094c63": {
-      "id": "0c46e3b83850c34b8fbc278c6d094c63",
-      "company": "Virgin Media O2",
-      "role": "Retail Advisor, 16hrs 6m Ftc, Worthing",
-      "location": "Worthing, United Kingdom"
-    },
-    "3fccedbdd49d4086f2f1d856ff3f6052": {
-      "id": "3fccedbdd49d4086f2f1d856ff3f6052",
-      "company": "Virgin Media O2",
-      "role": "Retail Advisor, 16hrs, Ballymena",
-      "location": "Ballymena, United Kingdom"
-    },
-    "06dee04da6ca4d8327eb117591a849f6": {
-      "id": "06dee04da6ca4d8327eb117591a849f6",
-      "company": "Virgin Media O2",
-      "role": "Retail Advisor, 16hrs, Poole",
-      "location": "Poole, United Kingdom"
-    },
-    "934433b1255cbee77f172d18b2ebdd7c": {
-      "id": "934433b1255cbee77f172d18b2ebdd7c",
-      "company": "Virgin Media O2",
-      "role": "Retail Advisor, 16hrs, Aberdeen - Union Square",
-      "location": "Aberdeen, United Kingdom"
-    },
-    "007bdf1a923be8efee052e42f116195a": {
-      "id": "007bdf1a923be8efee052e42f116195a",
-      "company": "Virgin Media O2",
-      "role": "Retail Advisor, 20hrs, Eastbourne",
-      "location": "Eastbourne, United Kingdom"
-    },
-    "2dbf3abd0c02bbf867dcd0aac2dcd05c": {
-      "id": "2dbf3abd0c02bbf867dcd0aac2dcd05c",
-      "company": "Virgin Media O2",
-      "role": "Retail Advisor, 16hrs, Worksop",
-      "location": "Worksop, United Kingdom"
-    },
-    "bd92e41cd75a2c2024ee62dd7771bca2": {
-      "id": "bd92e41cd75a2c2024ee62dd7771bca2",
-      "company": "Virgin Media O2",
-      "role": "Retail Advisor, 20hrs, Kings Lynn",
-      "location": "King's Lynn, United Kingdom"
-    },
-    "fec46d5cf48f4e211608604818682aea": {
-      "id": "fec46d5cf48f4e211608604818682aea",
-      "company": "Virgin Media O2",
-      "role": "Retail Advisor, 20hrs, Bedford",
-      "location": "Bedford, United Kingdom"
-    },
-    "21477f2388ac96f118aa9c3292781d36": {
-      "id": "21477f2388ac96f118aa9c3292781d36",
-      "company": "Costa Coffee",
-      "role": "6hr Seasonal Barista (fixed Term)",
-      "location": "Bradford, United Kingdom"
-    },
-    "13dc4f63f85df950b4faf1fbb7c73e4a": {
-      "id": "13dc4f63f85df950b4faf1fbb7c73e4a",
-      "company": "Royal Mail",
-      "role": "Postal Delivery Driver - Ipswich Delivery Office (ip1 1aa)",
-      "location": "Ipswich, United Kingdom"
-    },
-    "7d112619c55537331fdc66c089fb6268": {
-      "id": "7d112619c55537331fdc66c089fb6268",
-      "company": "WH Smith",
-      "role": "Weekend Airport Sales Assistant",
-      "location": "Manchester, United Kingdom"
-    },
-    "964be33b19bcdbcefaa1ab412c281370": {
-      "id": "964be33b19bcdbcefaa1ab412c281370",
-      "company": "Evri",
-      "role": "Courier Training And Onboarding Specialist",
-      "location": "High Wycombe, United Kingdom"
     }
   }
 }
