@@ -39682,5 +39682,335 @@
       }
     ],
     "meaning": "No longer selected; not proof of closure"
+  },
+  {
+    "asOf": "2026-12-21",
+    "removed": [
+      {
+        "id": "1041bf0b5607b1e8b0edda42650067e6",
+        "company": "Iceland Foods",
+        "role": "Retail Assistant",
+        "location": "Dorchester, England, United Kingdom"
+      },
+      {
+        "id": "516b185b14b55d33214b6a683251a37e",
+        "company": "Iceland Foods",
+        "role": "Cleaner (inside M25)",
+        "location": "Brixton, London, United Kingdom"
+      },
+      {
+        "id": "90b03caf7234ca6ab6c4ba4fa03f4e23",
+        "company": "Iceland Foods",
+        "role": "Cleaner",
+        "location": "Hyde, United Kingdom"
+      },
+      {
+        "id": "e4417ca4ebea19f972b12cd71aacf3d8",
+        "company": "Iceland Foods",
+        "role": "Retail Assistant (inside M25)",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "8297bc1a649964f7d53b4c4704111dda",
+        "company": "Entain",
+        "role": "Retail Customer Service",
+        "location": "Oldham, United Kingdom"
+      },
+      {
+        "id": "adb82fb2d573a195132e94573dc823bf",
+        "company": "Greene King",
+        "role": "Chef",
+        "location": "Taunton, United Kingdom"
+      },
+      {
+        "id": "ae436c2c56c67449f1389d7a539a020b",
+        "company": "Nando's",
+        "role": "Front Of House Nandoca - Fixed Term",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "f3b913841db072f26996a152620dbdc2",
+        "company": "Greene King",
+        "role": "Kitchen Assistant",
+        "location": "Eccles, United Kingdom"
+      },
+      {
+        "id": "6c79ab41a4c06f6c6c8d729485bb5c64",
+        "company": "Evri",
+        "role": "Cat C Driver Twilights",
+        "location": "Bury St Edmunds, United Kingdom"
+      },
+      {
+        "id": "9c895446e45e02019fe98b06eacd8ee0",
+        "company": "Greene King",
+        "role": "Team Leader",
+        "location": "Clapham Junction, United Kingdom"
+      },
+      {
+        "id": "e07fd1a1d87482656568a5c543d89d5e",
+        "company": "Sodexo UK & Ireland",
+        "role": "Bar Staff",
+        "location": "Portsmouth, United Kingdom"
+      },
+      {
+        "id": "29ce06570aa63af7dbaf051372dd7cd5",
+        "company": "Sodexo UK & Ireland",
+        "role": "Ward Catering Assistant",
+        "location": "Hereford, United Kingdom"
+      },
+      {
+        "id": "a84c2d3cbea224732630d1349337540d",
+        "company": "Lidl",
+        "role": "Cleaner",
+        "location": "Southampton, United Kingdom"
+      },
+      {
+        "id": "ca17ba872599f01c5d4a0a7000803206",
+        "company": "Sodexo UK & Ireland",
+        "role": "Chef",
+        "location": "Bexhill-on-Sea, United Kingdom"
+      },
+      {
+        "id": "855549f2e15e1930e45d8dee218a42e4",
+        "company": "Iceland Foods",
+        "role": "Retail Assistant - Online Picker (inside M25)",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "e88ca6168b6e91920528fc423e6b69d1",
+        "company": "Santander",
+        "role": "Customer Experience Advisor | S1 | Retail Banking | Basingstoke",
+        "location": "Basingstoke, United Kingdom"
+      },
+      {
+        "id": "ada7358c6f2877c595c57667af5cc34d",
+        "company": "Santander",
+        "role": "Customer Experience Consultant | S1 | Retail Banking | Portsmouth",
+        "location": "Portsmouth; United Kingdom"
+      },
+      {
+        "id": "c17e56912f8e4a79bcca2a70ae800dda",
+        "company": "Ramsay Health Care UK",
+        "role": "Bank Housekeeping Assistant",
+        "location": "Peterborough, United Kingdom"
+      },
+      {
+        "id": "230d945f8d1fcd7c2bf3df20039bc8ef",
+        "company": "BMI Healthcare (Circle)",
+        "role": "Driver (bank)",
+        "location": "Circle, United Kingdom"
+      },
+      {
+        "id": "670e99577b53ad7c6364b1c428d86b1e",
+        "company": "Greggs",
+        "role": "Team Member The Causeway Staines, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 8 January, 2027 Posted On 9 December, 2026 Contract Hours 25",
+        "location": "Staines, United Kingdom"
+      },
+      {
+        "id": "1e60d17bfc871560d7a26864633893f5",
+        "company": "Seasalt Cornwall",
+        "role": "Sales Advisor - 12 Hour Permanent Contract",
+        "location": "Bristol, Bristol, City of, United Kingdom"
+      },
+      {
+        "id": "6e2f443eb1e5e9ba1dd21a7438b2c181",
+        "company": "Seasalt",
+        "role": "Sales Advisor - 12 Hour Permanent Contract",
+        "location": "Bristol, GB"
+      },
+      {
+        "id": "4f2067c2716673f00e67d90b1395eec4",
+        "company": "Waythrough",
+        "role": "Healthcare Assistant",
+        "location": "Exeter, United Kingdom"
+      },
+      {
+        "id": "c1eaed69c31080cefda223d1a3a281c7",
+        "company": "Intertek",
+        "role": "Qsr Retail Auditor",
+        "location": "Tyne and Wear; England; United Kingdom"
+      },
+      {
+        "id": "d4a4527f8508d4eed0a572f11093ed4a",
+        "company": "Brambles",
+        "role": "Flt Driver (weekend Only)",
+        "location": "Manchester, United Kingdom"
+      },
+      {
+        "id": "77e8aca7af6dc9c88ebb5a9d9692dd82",
+        "company": "Delaware North",
+        "role": "Concessions Catering Manager, Stadium Of Light",
+        "location": "Sunderland, Tyne and Wear, United Kingdom"
+      },
+      {
+        "id": "421499cc03fa87d3c83f5f7c8e05473d",
+        "company": "Nestle SA",
+        "role": "Retail Sales Assistant - Central London",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "2c9bd7cb15d2c018a2f50b21e235ccd6",
+        "company": "GXO Logistics",
+        "role": "Warehouse Operative (3 Month Ftc)",
+        "location": "Northampton, GB"
+      },
+      {
+        "id": "d05523a8e40a1661a31f2fc1e3c2287f",
+        "company": "Exertis",
+        "role": "Kitchen Assistant - Cannock",
+        "location": "Cannock, England, United Kingdom"
+      },
+      {
+        "id": "25ffa8b2b12b6dc9f57fb44e6c9c1d94",
+        "company": "Harris Teeter",
+        "role": "Part Time Self Checkout Cashier",
+        "location": "Alexandria, United Kingdom"
+      },
+      {
+        "id": "04c6ca8fff3055d036e54ce3d99ffe0d",
+        "company": "Speedy Asset Services Ltd",
+        "role": "Driver Category C Norwich, United Kingdom Competitive Fixed Term Apply By 25 November, 2026 Posted On 6 November, 2026",
+        "location": "Norwich, United Kingdom"
+      },
+      {
+        "id": "0bffb42933b55e42765ecae52a10cc9f",
+        "company": "Affinity Trust",
+        "role": "Part Time Support Worker - Inverurie Inverurie, United Kingdom £13.45 - £13.45 Part Time Apply By 6 December, 2026 Posted On 6 November, 2026",
+        "location": "Inverurie, United Kingdom"
+      },
+      {
+        "id": "14372ae0ae7633658ef3799e2d2323b9",
+        "company": "yourcareer",
+        "role": "Retail Sales Advisor - 30 Hours Gateshead, United Kingdom £12.71 Per Hour With Ote Of £36,000 Part Time Apply By 21 December, 2026 Posted On 6 November, 2026",
+        "location": "Gateshead, United Kingdom"
+      },
+      {
+        "id": "2f71587511c334c701f21cf5474ea98d",
+        "company": "yourcareer",
+        "role": "Retail Sales Advisor - 20 Hours Huddersfield, United Kingdom £12.71 Per Hour With An Ote Of £20000 Part Time Apply By 28 December, 2026 Posted On 6 November, 2026",
+        "location": "Huddersfield, West Yorkshire, United Kingdom"
+      },
+      {
+        "id": "516db09e2b98b67a63a8eefb15a67001",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant With Driving St Breward, United Kingdom £12.71 - £12.71 Fixed Term Apply By 6 December, 2026 Posted On 6 November, 2026",
+        "location": "St Breward, United Kingdom"
+      },
+      {
+        "id": "8d1eb2a2073efdb2f5e9eb0066fc3ebb",
+        "company": "Hilton Worldwide",
+        "role": "Room Attendant - Part-time",
+        "location": "York, United Kingdom"
+      },
+      {
+        "id": "8f749ab05241bf98c558e35a32667f6e",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant Bristol, United Kingdom Highly Competitive Hourly Rate Zero Hours Apply By 6 December, 2026 Posted On 6 November, 2026",
+        "location": "Bristol, United Kingdom"
+      },
+      {
+        "id": "b44c32e95d8c8f97a3c6cc53971b7456",
+        "company": "Agincare Group",
+        "role": "Bank Housekeeper Swindon, United Kingdom (incl. Northern Ireland) £12.72 Part Time Apply By 6 December, 2026",
+        "location": "Swindon, United Kingdom"
+      },
+      {
+        "id": "bb84de51c947a3bfe3139c8ed39f7b83",
+        "company": "Agincare Group",
+        "role": "Bank Kitchen Assistant Hayling Island, United Kingdom (incl. Northern Ireland) £12.72 Part Time Apply By 6 December, 2026",
+        "location": "Hayling Island, United Kingdom"
+      },
+      {
+        "id": "c7cd789518e6c9a727de7dbdf3d4287e",
+        "company": "Affinity Trust",
+        "role": "Part Time Support Worker - Inverurie (fixed Term Maternity Cover) Inverurie, United Kingdom £13.45 - £13.45 Fixed Term Apply By 6 December, 2026 Posted On 6 November, 2026",
+        "location": "Inverurie, United Kingdom"
+      },
+      {
+        "id": "e9a98ae55434551f7ec4d9a763278173",
+        "company": "sb-fm",
+        "role": "Temporary Cleaner",
+        "location": "Aylesbury, United Kingdom"
+      },
+      {
+        "id": "f1efe2ef44bc68cd3cec847fac71d0a7",
+        "company": "CARE SOUTH",
+        "role": "Kitchen Assistant",
+        "location": "Poole, England, United Kingdom"
+      },
+      {
+        "id": "f246973070d3ee81110cefbf39e5d065",
+        "company": "sb-fm",
+        "role": "Casual Cleaner",
+        "location": "Cockerouth, United Kingdom"
+      },
+      {
+        "id": "f2d459c04c4cbfd7d997637a986323b5",
+        "company": "Smiggle",
+        "role": "Sales Assistant - Smiggle Uk - Walton On Thames",
+        "location": "Walton on Thames, United Kingdom"
+      },
+      {
+        "id": "1df4b6d483fc74c6da3cd666e37f81b2",
+        "company": "Mango",
+        "role": "Multifunctional Sales Associate (20 Hours, Fix Term, Long Acre)",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "f9b0a536a55a5ec41cbac3bf04cefd3b",
+        "company": "Tommy Hilfiger",
+        "role": "Part Time Sales Associate, Tommy Hilfiger - Cheshire Oaks Pop Up (ftc)",
+        "location": "Cheshire Oaks, United Kingdom"
+      },
+      {
+        "id": "a655c9cc562d69505a168da9087ba2aa",
+        "company": "Nestle Ltd",
+        "role": "Retail Sales Assistant - Central London",
+        "location": "Central London, United Kingdom"
+      },
+      {
+        "id": "a0bbb7d8708ead9ace505c900a18f746",
+        "company": "Costa Coffee",
+        "role": "Barista Fix Term",
+        "location": "Redditch, United Kingdom"
+      },
+      {
+        "id": "19c387a0581b6aea9ab8a935a33f96be",
+        "company": "Vodafone",
+        "role": "Three - Retail Customer Advisor (coleraine) - 12 Hours",
+        "location": "Coleraine, United Kingdom"
+      },
+      {
+        "id": "ae9be54ce8b7f6b8c4faf0b2c39dbb41",
+        "company": "Estée Lauder",
+        "role": "Mac Free Standing Store Retail Artist 14 Hours / 2 Days",
+        "location": "Liverpool, United Kingdom"
+      },
+      {
+        "id": "35ef88dd7b0ed31c8f62e2ae80a9372f",
+        "company": "Reiss",
+        "role": "Seasonal Sales Associate | Christmas",
+        "location": "Kingston, United Kingdom"
+      },
+      {
+        "id": "62f6e3efc266af4c66b48140c05c3e59",
+        "company": "Evri",
+        "role": "Courier Trainer And Onboarding Specialist",
+        "location": "Luton, United Kingdom"
+      },
+      {
+        "id": "8711f361e0770973dbcad9ff66ba4fb9",
+        "company": "BMI Healthcare (Circle)",
+        "role": "Healthcare Assistant - Oncology (bank)",
+        "location": "Great Missenden, United Kingdom"
+      },
+      {
+        "id": "81250795fc311054d3f82f4478723461",
+        "company": "Stagecoach Group",
+        "role": "Cleaner - Hourly",
+        "location": "Worksop, Nottinghamshire, United Kingdom"
+      }
+    ],
+    "meaning": "No longer selected; not proof of closure"
   }
 ]
