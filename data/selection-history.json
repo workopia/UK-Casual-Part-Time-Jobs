@@ -41968,5 +41968,251 @@
       }
     ],
     "meaning": "No longer selected; not proof of closure"
+  },
+  {
+    "asOf": "2026-12-27",
+    "removed": [
+      {
+        "id": "a92880881d399aadfcc3599cb177a97b",
+        "company": "Royal Mail",
+        "role": "Postal Delivery Driver (postie)",
+        "location": "Leyland, United Kingdom"
+      },
+      {
+        "id": "a8519cbec3a1b3c143bf8dc092d99d0f",
+        "company": "Greene King",
+        "role": "Kitchen Assistant",
+        "location": "Carlisle, United Kingdom"
+      },
+      {
+        "id": "b0e83f56dc97b118660d7bf4fbd14366",
+        "company": "Sodexo UK & Ireland",
+        "role": "Cleaner Operative Part Time",
+        "location": "Chester, United Kingdom"
+      },
+      {
+        "id": "d866c6a7be6093128cf0dd5b3597a7e7",
+        "company": "Sodexo UK & Ireland",
+        "role": "Kitchen Porter (Nights)",
+        "location": "Stoke on Trent, United Kingdom"
+      },
+      {
+        "id": "cfd5182150ec1f2ee72d5d1f06fe557f",
+        "company": "Morrisons",
+        "role": "Customer Assistant - Service",
+        "location": "20 Auchinlea Way, United Kingdom"
+      },
+      {
+        "id": "5bbf3a9e58a3a11b5f049266eb26c0b4",
+        "company": "Spire Healthcare",
+        "role": "Bank Chef",
+        "location": "Gatwick, United Kingdom; Horley, West Sussex"
+      },
+      {
+        "id": "6762b94f901af15fe5acd18026d4514c",
+        "company": "Mango",
+        "role": "Multifunctional Sales Associate (8 Hours, Fix Term, Silverburn)",
+        "location": "Glasgow; United Kingdom"
+      },
+      {
+        "id": "383f190669cc16857782a854d2c7f413",
+        "company": "Evri",
+        "role": "Warehouse Operative 16 Hours Per Week",
+        "location": "Ryton on Dunsmore, United Kingdom"
+      },
+      {
+        "id": "a3b5c57b374e4e804180c98733e7cb15",
+        "company": "Evri",
+        "role": "Warehouse Operative Ftc",
+        "location": "Ryton on Dunsmore, United Kingdom"
+      },
+      {
+        "id": "bb79432abde6c9f25a6e91390546d815",
+        "company": "Evri",
+        "role": "Part Time Warehouse Operative",
+        "location": "Ryton on Dunsmore, United Kingdom"
+      },
+      {
+        "id": "c1629844b1abe1dd46b5394401cb3131",
+        "company": "Evri",
+        "role": "Warehouse Pro Twilights",
+        "location": "Gatwick; United Kingdom"
+      },
+      {
+        "id": "fb5ed725f1a39bbc63ee55d7ed13e615",
+        "company": "The Estée Lauder Companies Inc.",
+        "role": "Beauty Advisor/Retail Artist - Bobbi Brown - Parttime-Regular - John Lewis - Brent Cross - 4 days",
+        "location": "Brent Cross, London, England"
+      },
+      {
+        "id": "c0d4db37aed37d1afc33663994d1242e",
+        "company": "The Estée Lauder Companies Inc.",
+        "role": "Beauty Advisor/Retail Artist - Bobbi Brown - Parttime-Regular - John Lewis - Brent Cross",
+        "location": "Brent Cross, London, England"
+      },
+      {
+        "id": "02908fe26f253df08d38a45e5f225192",
+        "company": "Affinity Trust",
+        "role": "Part Time Support Worker - Newbury, Berkshire Newbury, United Kingdom £13.19 - £13.19 Part Time Apply By 26 November, 2026 Posted On 12 November, 2026",
+        "location": "Newbury, Berkshire, United Kingdom"
+      },
+      {
+        "id": "0b6f5acd574bcb62b113060fd0a4025d",
+        "company": "Swanton Care",
+        "role": "Waking Night Support Worker - Children's Services Part Time",
+        "location": "Bolton, United Kingdom"
+      },
+      {
+        "id": "1f4ee9fedf0b497d214595426761878e",
+        "company": "dorsetcouncil",
+        "role": "Teaching Assistant Level 2g - Muscliff Primary School",
+        "location": "Bournemouth, United Kingdom"
+      },
+      {
+        "id": "2c23d621c112dca6dd8aa0d16d778d00",
+        "company": "Swanton Care",
+        "role": "Bank Support Worker - Adult Supported Living",
+        "location": "Norwich, England, United Kingdom"
+      },
+      {
+        "id": "2eb7b7ab6a1c94c3048bae280aa6a999",
+        "company": "dorsetcouncil",
+        "role": "Teaching Assistant - Wyke Regis Primary Federation",
+        "location": "Wyke Regis, United Kingdom"
+      },
+      {
+        "id": "43c68ab55c14a40fec621b3cdb448b40",
+        "company": "dorsetcouncil",
+        "role": "Teaching Assistant Level 2 - Muscliff Primary School",
+        "location": "Bournemouth, United Kingdom"
+      },
+      {
+        "id": "4659c74f254ae850ed8cf5d05f45d392",
+        "company": "HCRG Care Group",
+        "role": "Community Healthcare Assistant Camberley, United Kingdom £25,500 Permanent - Part Time Apply By 29 November, 2026 Posted On 12 November, 2026",
+        "location": "Camberley; United Kingdom"
+      },
+      {
+        "id": "5ea5cbce613777ecf6ba08b800f585c7",
+        "company": "WH Smith PLC",
+        "role": "Sales Assistant - Temp",
+        "location": "London, England, United Kingdom"
+      },
+      {
+        "id": "71e7f5e40f3af37f1f461b9ad064d4a9",
+        "company": "Lincolnshire County Council",
+        "role": "Sen Tutor- Functional Skills - Inclusive Tutoring Network Thorney , United Kingdom £40 An Hour Relief Apply By 11 December, 2026 Posted On 12 November, 2026",
+        "location": "Thorney, United Kingdom"
+      },
+      {
+        "id": "7af8fc4b3bc7a0931a3e8073c4c6c281",
+        "company": "Liverpool Football Club and Athletic Grounds Ltd",
+        "role": "Christmas Retail Sales Advisor, London Store London, United Kingdom Market Rate Fixed Term Apply By 26 November, 2026 Posted On 12 November, 2026",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "7d8b4fa28d9b0a41a622bf959bb72e14",
+        "company": "Carlisle Support Services",
+        "role": "Matchday Accessibility Steward Huddersfield, United Kingdom £14.45 - £13.45 Temporary/casual Apply By 12 December, 2026 Posted On 12 November, 2026",
+        "location": "Huddersfield, United Kingdom"
+      },
+      {
+        "id": "8f9b38c741ac91ca0e7c530d1cbab53a",
+        "company": "yourcareer",
+        "role": "Retail Sales Advisor - 20 Hours Kings Lynn, United Kingdom £12.71 Per Hour With Ote Of £24,000 Per Year, Plus Benefits Part Time Apply By 12 December, 2026 Posted On 12 November, 2026",
+        "location": "Kings Lynn; United Kingdom"
+      },
+      {
+        "id": "e262b900267b7e5e721c8babd5b5294e",
+        "company": "St Mary's Catholic First School, Dorchester",
+        "role": "Nursery Practitioner - St Mary's Catholic First School, Dorchester",
+        "location": "Dorchester, United Kingdom"
+      },
+      {
+        "id": "f501fbb582967a61d422f283e86d0039",
+        "company": "yourcareer",
+        "role": "Retail Sales Advisor - 30 Hours 9 Months Fixed Term Cannock, United Kingdom £12.71 Per Hour With An Ote Of £30,500 Fixed Term Apply By 12 December, 2026 Posted On 12 November, 2026",
+        "location": "Cannock, United Kingdom"
+      },
+      {
+        "id": "a60600dcc24bb2ee2a25242091bc3bbf",
+        "company": "Leeds Community Healthcare",
+        "role": "Domestic Caretaker Citywide Relief Leeds, United Kingdom £25272 Per Annum Pro Rata Permanent Apply By 26 November, 2026 Posted On 11 November, 2026",
+        "location": "Leeds, United Kingdom"
+      },
+      {
+        "id": "6768263cad7447b889000a0016525b46",
+        "company": "Priory Group",
+        "role": "Part Time Support Worker - Male",
+        "location": "Glasgow, United Kingdom"
+      },
+      {
+        "id": "bbfec3462171673d6080e2e27d82a695",
+        "company": "Priory Group",
+        "role": "Part Time Support Worker - Female",
+        "location": "Glasgow, United Kingdom"
+      },
+      {
+        "id": "f7b6c574dd964bac9f50bf7a7a042426",
+        "company": "Missoma",
+        "role": "Seasonal Style Curator Part-time (luxury Retail)",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "9a98a1cf1639142d8fe383bb930fef40",
+        "company": "Publicis Sapient",
+        "role": "Data Privacy Steward",
+        "location": "Chancery Lane, UK"
+      },
+      {
+        "id": "df3fb36790d36f657eaae243cd5e8955",
+        "company": "ALS Limited",
+        "role": "Sample Collection Driver - Part Time",
+        "location": "Carlisle, United Kingdom"
+      },
+      {
+        "id": "f4d69ecfc3136aee12478480455d0f51",
+        "company": "ALS Limited",
+        "role": "Sample Collection Driver - Zero Hours",
+        "location": "Carlisle, United Kingdom"
+      },
+      {
+        "id": "f75e334efa1ef8ef57ce24d31f281dd5",
+        "company": "ALS Limited",
+        "role": "Sample Collection Driver - Zero Hours Rotherham",
+        "location": "Rotherham, United Kingdom"
+      },
+      {
+        "id": "d49b300b004762720272d4dc6dea6feb",
+        "company": "Allen Motor Group",
+        "role": "Delivery Driver",
+        "location": "Rayleigh, UK"
+      },
+      {
+        "id": "503d3365d6681101723a3526fbe556b1",
+        "company": "The Works Stores Ltd",
+        "role": "Retail Sales Assistant Keyholder - Temporary Contract",
+        "location": "Tiverton, United Kingdom"
+      },
+      {
+        "id": "2e157b8156cd1c745d83f88ea353c4be",
+        "company": "Costa Coffee",
+        "role": "Barista Maestro Pt 25hrs Sharpdaleloan Dt",
+        "location": "Cameron Toll, Edinburgh, United Kingdom"
+      },
+      {
+        "id": "51007c8b66cae3ed9f593d81d6fc6193",
+        "company": "Costa Coffee",
+        "role": "Barista Part Time 10hrs",
+        "location": "Coventry, United Kingdom"
+      },
+      {
+        "id": "f66185cdfdded9569ddaa017c8e26be7",
+        "company": "Costa Coffee",
+        "role": "Barista Maestro Flexible 25hrs",
+        "location": "Bradford, United Kingdom"
+      }
+    ],
+    "meaning": "No longer selected; not proof of closure"
   }
 ]
