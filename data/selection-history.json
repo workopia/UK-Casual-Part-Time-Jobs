@@ -42214,5 +42214,371 @@
       }
     ],
     "meaning": "No longer selected; not proof of closure"
+  },
+  {
+    "asOf": "2026-12-28",
+    "removed": [
+      {
+        "id": "020eda536b3dd307e74f274a9615dd0f",
+        "company": "Iceland Foods",
+        "role": "Home Delivery Driver",
+        "location": "Clydebank, UK"
+      },
+      {
+        "id": "b366e4c5fa7d6206f0269a7c5a933a0d",
+        "company": "Iceland Foods",
+        "role": "Retail Assistant - Online Picker",
+        "location": "Leeds, United Kingdom"
+      },
+      {
+        "id": "b9f4ac2592ed85fa0e19f3381d892d41",
+        "company": "Greene King",
+        "role": "Kitchen Assistant",
+        "location": "Sidcup, United Kingdom"
+      },
+      {
+        "id": "068386e184c5766773ca1c03842133b6",
+        "company": "Royal Mail",
+        "role": "Postal Delivery Driver (postie)",
+        "location": "Salford, United Kingdom"
+      },
+      {
+        "id": "31a08956d838947309b25fc1863a96eb",
+        "company": "Nando's",
+        "role": "Back Of House Nandoca",
+        "location": "Coventry, United Kingdom"
+      },
+      {
+        "id": "1162469557f57e47e30c264f31e68d4a",
+        "company": "Iceland Foods",
+        "role": "Retail Assistant",
+        "location": "Doncaster, United Kingdom"
+      },
+      {
+        "id": "a881a83e91241c83444e9f875483d68a",
+        "company": "Greggs",
+        "role": "Team Member 121 Pound Way Cowley, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 22 January, 2027 Posted On 23 December, 2026 Contract Hours 10",
+        "location": "Cowley, United Kingdom"
+      },
+      {
+        "id": "fa233f8825d13672cdf0c7a83a0b0bd1",
+        "company": "Greggs",
+        "role": "Team Member Coatbridge, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 23 January, 2027 Posted On 23 December, 2026 Contract Hours 16",
+        "location": "Coatbridge; United Kingdom"
+      },
+      {
+        "id": "0f8d850345c1c83b87826aff24e35df8",
+        "company": "Iceland Foods",
+        "role": "Cleaner",
+        "location": "Coventry, United Kingdom"
+      },
+      {
+        "id": "cf0e44a313c766819d6cee1e543bd0d2",
+        "company": "Ramsay Health Care UK",
+        "role": "Housekeeping Assistant",
+        "location": "York, United Kingdom"
+      },
+      {
+        "id": "aeb3f99e2f28d76dba5d3164faf2345d",
+        "company": "Nando's",
+        "role": "Back Of House Team Member",
+        "location": "Tunbridge Wells, United Kingdom"
+      },
+      {
+        "id": "6b46f0f3247f35857f841edbf4953e7b",
+        "company": "Nando's",
+        "role": "Back Of House Nandoca (kitchen)",
+        "location": "Taplow, United Kingdom"
+      },
+      {
+        "id": "e98b99256fc894f5f89416ba96c1cc61",
+        "company": "Evri",
+        "role": "Hgv Class 2 Night Driver",
+        "location": "Pen, United Kingdom"
+      },
+      {
+        "id": "014389b2732c91633d1e8d28141d0b80",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant Newcastle , United Kingdom £12.71 - £12.71 Part Time Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Newcastle, United Kingdom"
+      },
+      {
+        "id": "1130516cc19c9bb4606d353ccab7fb91",
+        "company": "Agincare Group",
+        "role": "Bank Support Worker - Children's Residential Home Wimborne, United Kingdom (incl. Northern Ireland) From £14.50ph + Additional For Overnight Shifts Temporary Apply By 13 December, 2026",
+        "location": "Wimborne, United Kingdom"
+      },
+      {
+        "id": "135ac35e38749b8876b11bce2ef3d602",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant Newcastle, United Kingdom £12.71 - £12.71 Part Time Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Newcastle, United Kingdom"
+      },
+      {
+        "id": "1bf10039e344ba6f965eaf73f0fe0a49",
+        "company": "The Brandon Trust",
+        "role": "Support Worker - Winchester Winchester, United Kingdom £12.71 - £12.87 Permanent - Full Time & Part-time Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Winchester, United Kingdom"
+      },
+      {
+        "id": "20af3b5d29de64879992543f66862e2c",
+        "company": "Skillforce Recruitment",
+        "role": "Container Reachstacker + Hc/mc Driver",
+        "location": "Welshpool, United Kingdom"
+      },
+      {
+        "id": "26bdbb64d91f6bdfb05537d9ee566956",
+        "company": "Aspens Services Ltd",
+        "role": "Area Chef Derby, United Kingdom 18 - 18 Fixed Term Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Derby, United Kingdom"
+      },
+      {
+        "id": "32408ea5d47fdd7e3a9c5f554eca4bca",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Cranfield, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 13 November, 2026",
+        "location": "Cranfield, United Kingdom"
+      },
+      {
+        "id": "35f2373238eb43cc2766fb70a71c23fd",
+        "company": "Agincare Group",
+        "role": "Bank Housekeeper Derby, United Kingdom (incl. Northern Ireland) £12.72 Part Time Apply By 13 December, 2026",
+        "location": "Derby; United Kingdom"
+      },
+      {
+        "id": "3b2e49c9048c9bb20a96dfa2e6c50d29",
+        "company": "Affinity Trust",
+        "role": "Support Worker - Sheffield (s20) Sheffield , United Kingdom £13 - £13 Part Time Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Sheffield, United Kingdom"
+      },
+      {
+        "id": "3d78ba492db4f93af5dc4526bd9f4295",
+        "company": "Affinity Trust",
+        "role": "Female Support Worker - Wisbech Wisbech, Cambridgeshire, United Kingdom 13.45 Fixed Term Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Wisbech, Cambridgeshire, United Kingdom"
+      },
+      {
+        "id": "3e2ea8c36da6ad58cbec920ac07f0b56",
+        "company": "Pinnacle Group",
+        "role": "Communal Cleaner Hull, United Kingdom £7931.04 - £7931.04 Fixed Term Apply By 11 December, 2026 Posted On 13 November, 2026",
+        "location": "Hull, United Kingdom"
+      },
+      {
+        "id": "4695419b532e171a85ae52a7d04b0cf8",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant Newcastle Upon Tyne, United Kingdom £12.71 - £12.71 Part Time Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Newcastle Upon Tyne; United Kingdom"
+      },
+      {
+        "id": "56583289be1c5517dfc9328869cd7f75",
+        "company": "Affinity Trust",
+        "role": "Male Support Worker - Snettisham Snettisham, Norfolk, United Kingdom 13.06 Part Time Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Snettisham, Norfolk, United Kingdom"
+      },
+      {
+        "id": "6474a1e4fb1bec55c80ed0e75de8fafd",
+        "company": "Avante Care & Support",
+        "role": "Relief Cook - Parkview Bexleyheath, United Kingdom £14.40 - £14.40 Relief/ Bank/ Casual Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Bexleyheath; United Kingdom"
+      },
+      {
+        "id": "653bdf52b4772398065502801d4fad17",
+        "company": "Affinity Trust",
+        "role": "Support Worker - Wisbech Wisbech, Cambridgeshire, United Kingdom £13.45 - £13.45 Part Time Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Wisbech, Cambridgeshire, United Kingdom"
+      },
+      {
+        "id": "725d0ff55c20b793fcc847c39d1b04e4",
+        "company": "Agincare Group",
+        "role": "Bank Cook Christchurch, United Kingdom (incl. Northern Ireland) £13.50 Part Time Apply By 13 December, 2026",
+        "location": "Christchurch; United Kingdom"
+      },
+      {
+        "id": "82b30ac749ef5a72282705d40db5d0ed",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant Salford/redhill/horley, United Kingdom £12.71 Per Hour Part Time Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Salford, United Kingdom; Redhill, United Kingdom; Horley, United Kingdom"
+      },
+      {
+        "id": "8cdf35154f914146ace0651fb8e1c874",
+        "company": "Manchester City Council",
+        "role": "Teaching Assistant Level 3",
+        "location": "Manchester, United Kingdom"
+      },
+      {
+        "id": "8f3ddf587342c91d87fd3ffe580153b8",
+        "company": "Agincare Group",
+        "role": "Cook - Bank Contract Fareham, United Kingdom (incl. Northern Ireland) £13.30 Part Time Apply By 13 December, 2026",
+        "location": "Fareham, United Kingdom"
+      },
+      {
+        "id": "9612befd921ffb471f8cd20e7b7fe450",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant Cradley Heath, United Kingdom £13.50 Per Hour Zero Hours Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Cradley Heath, United Kingdom"
+      },
+      {
+        "id": "9b932adcbaa401fb82df41d54626b9b2",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant Derby, United Kingdom £12.71 - £12.71 Fixed Term Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Derby, United Kingdom"
+      },
+      {
+        "id": "b9b56c5f8e0c8cdf9c10776a08cd81f0",
+        "company": "Agincare Group",
+        "role": "Bank Cook Wimbourne, United Kingdom (incl. Northern Ireland) £15.00 Part Time Apply By 13 December, 2026",
+        "location": "Wimborne; United Kingdom"
+      },
+      {
+        "id": "bf5260e1689d1d34d8f5552ebbc7a323",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Nottingham, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 13 November, 2026",
+        "location": "Nottingham, United Kingdom"
+      },
+      {
+        "id": "c64df1fad31fac970235aa560459a38e",
+        "company": "Agincare Group",
+        "role": "Bank Housekeeper Coleford , United Kingdom (incl. Northern Ireland) £12.87 Part Time Apply By 13 December, 2026",
+        "location": "Coleford, United Kingdom"
+      },
+      {
+        "id": "c6faa4fd70f59873d8d692d0a8c7599c",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Rugby, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 13 November, 2026",
+        "location": "Rugby, United Kingdom"
+      },
+      {
+        "id": "c801d571189840094d2741696c9af9e6",
+        "company": "Childbase Partnership",
+        "role": "Seasonal Nursery Practitioner Leighton Buzzard, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 13 November, 2026",
+        "location": "Leighton Buzzard, United Kingdom"
+      },
+      {
+        "id": "cdb606e07dd168bb4289ce488e1af641",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Redbourn, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 13 November, 2026",
+        "location": "Redbourn, United Kingdom"
+      },
+      {
+        "id": "cf1811a44a72d0fd6cdf1372ab813bcc",
+        "company": "Agincare Group",
+        "role": "Bank Cook Bournemouth, United Kingdom (incl. Northern Ireland) £13.97 Part Time Apply By 13 December, 2026",
+        "location": "Bournemouth, United Kingdom"
+      },
+      {
+        "id": "eb15d22499e8f38954c4e40905c71e06",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Leighton Buzzard, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 13 November, 2026",
+        "location": "Leighton Buzzard, United Kingdom"
+      },
+      {
+        "id": "eb22cf96417e548bf7c3c6fa279f61ad",
+        "company": "Affinity Trust",
+        "role": "Female Support Worker - Chatteris Chatteris, Cambridgeshire, United Kingdom 13.45 Fixed Term Apply By 13 December, 2026 Posted On 13 November, 2026",
+        "location": "Chatteris, Cambridgeshire, United Kingdom"
+      },
+      {
+        "id": "f0b28bec9ef23d76fca0e6a3be6a5611",
+        "company": "Agincare Group",
+        "role": "Bank Care Assistant Weymouth, United Kingdom (incl. Northern Ireland) £12.76 Part Time Apply By 13 December, 2026",
+        "location": "Weymouth, United Kingdom"
+      },
+      {
+        "id": "69f0d00ef4a568afe5f0abc837ed954d",
+        "company": "Alliance UniChem IP Ltd",
+        "role": "Warehouse Operative Outbound-2",
+        "location": "Belfast, United Kingdom"
+      },
+      {
+        "id": "25e7a32483339329fb06f83066ac6cf2",
+        "company": "Royal Mencap Society",
+        "role": "Waking Night Support Worker - Bridlington",
+        "location": "Bridlington, United Kingdom"
+      },
+      {
+        "id": "305c8bc367fd7b4fabf2c51d28069c11",
+        "company": "Royal Mencap Society",
+        "role": "Waking Night Support Worker - Northallerton",
+        "location": "Northallerton, United Kingdom"
+      },
+      {
+        "id": "a27c841202978d92a4395023f3fbce0a",
+        "company": "Royal Mencap Society",
+        "role": "Support Worker - West Bridgford",
+        "location": "West Bridgford; United Kingdom"
+      },
+      {
+        "id": "85246d9f83aabb13fe153ad2a26297bd",
+        "company": "Royal Mencap Society",
+        "role": "Support Worker - Hoddesdon, Hertfordshire",
+        "location": "Hoddesdon, Hertfordshire, United Kingdom"
+      },
+      {
+        "id": "81e5a5e618f99d6fb5524592b6cf88eb",
+        "company": "Royal Mencap Society",
+        "role": "Relief Support Worker - West Bridgford",
+        "location": "West Bridgford, United Kingdom"
+      },
+      {
+        "id": "2ac6b455ce288289b8f648d09707b0f0",
+        "company": "Costa Coffee",
+        "role": "Barista 15hours",
+        "location": "Drive Thru, United Kingdom"
+      },
+      {
+        "id": "2cc280cb21657e388ff10699d6832f7a",
+        "company": "Costa Coffee",
+        "role": "Barista - Beverley Dt",
+        "location": "Beverley, United Kingdom"
+      },
+      {
+        "id": "7578becdb6e28e42934dbe0cec50478d",
+        "company": "Costa Coffee",
+        "role": "Barista Part Time 15h - Week Days",
+        "location": "Western Avenue, United Kingdom"
+      },
+      {
+        "id": "a13d845c9e1e2997905b37cc63fe732c",
+        "company": "Costa Coffee",
+        "role": "Barista 20hrs Xmas Temp",
+        "location": "275 Bradford Rd, United Kingdom"
+      },
+      {
+        "id": "fd0399c3344dfcc49e22d4ded1bdd532",
+        "company": "Costa Coffee",
+        "role": "Barista Pt Asda Tilbury",
+        "location": "Tilbury, Essex, United Kingdom"
+      },
+      {
+        "id": "6427b0180beeabe3380b2986975cfd0d",
+        "company": "Greene King",
+        "role": "Junior Sous Chef",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "c5a4d0ddd670ea79454ea88ea1e77bcb",
+        "company": "Stagecoach Group",
+        "role": "Part Time Vehicle Cleaner - Hartlepool Depot",
+        "location": "Hartlepool, United Kingdom"
+      },
+      {
+        "id": "685e59f3fbc607c6978bdb5233074efe",
+        "company": "The Estée Lauder Companies Inc.",
+        "role": "Bobbi Brown Retail Artist 37.5 / 5 Days Temp Cover",
+        "location": "London, England, GB"
+      },
+      {
+        "id": "c425754d4330ccfd9859a05d0ebce059",
+        "company": "Deckers",
+        "role": "8 Hours Seasonal Sales Associate",
+        "location": "London; United Kingdom"
+      },
+      {
+        "id": "fadb97e0d6d8c6bef742c30996bcea5a",
+        "company": "JD Sports",
+        "role": "Part Time Store Colleague - Apparel Stockroom",
+        "location": "Reading, United Kingdom"
+      }
+    ],
+    "meaning": "No longer selected; not proof of closure"
   }
 ]
