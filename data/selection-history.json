@@ -43570,5 +43570,719 @@
       }
     ],
     "meaning": "No longer selected; not proof of closure"
+  },
+  {
+    "asOf": "2027-01-01",
+    "removed": [
+      {
+        "id": "1ad72546193c3ed368770b3f699961ee",
+        "company": "Superdrug",
+        "role": "Sales Assistant",
+        "location": "Lancaster, United Kingdom"
+      },
+      {
+        "id": "1fe7d3306fd372eaea275fe5a3373cb0",
+        "company": "JYSK",
+        "role": "Sales Assistant - Swansea - 30h/week",
+        "location": "Swansea, United Kingdom"
+      },
+      {
+        "id": "6e8c3d97e8a52e75b153205b7da57c18",
+        "company": "JYSK",
+        "role": "Sales Assistant - Swansea - 20h/week",
+        "location": "Swansea, United Kingdom"
+      },
+      {
+        "id": "86255b58f5e8b77ae4fbcf124f5c1fbe",
+        "company": "JYSK",
+        "role": "Sales Assistant - Swansea - 12h/week",
+        "location": "Swansea, United Kingdom"
+      },
+      {
+        "id": "a2ad81d2b22b0c4ca1f3a22c374b44c5",
+        "company": "JYSK",
+        "role": "Sales Assistant - Swansea - 8h/week",
+        "location": "Swansea, United Kingdom"
+      },
+      {
+        "id": "c15e822a95f59384e7cdf03b23c02963",
+        "company": "JYSK",
+        "role": "Sales Assistant - Newport - 30h/week",
+        "location": "Liverpool, United Kingdom"
+      },
+      {
+        "id": "e4ea1cffd662744d5c2337744cc150ed",
+        "company": "JYSK",
+        "role": "Sales Assistant - Newport - 20h/week",
+        "location": "Liverpool; United Kingdom"
+      },
+      {
+        "id": "be760d12eae0037b8027ef6faaabca2c",
+        "company": "JYSK",
+        "role": "Sales Assistant - Newport - 12h/week",
+        "location": "Liverpool, United Kingdom"
+      },
+      {
+        "id": "7e5c272132e4c41bcef584a973ff2871",
+        "company": "JYSK",
+        "role": "Sales Assistant - Newport - 8h/week",
+        "location": "Liverpool, United Kingdom"
+      },
+      {
+        "id": "903bcf7c01f1a0f68d36684db647def7",
+        "company": "Primark",
+        "role": "Retail Assistant",
+        "location": "Barnstaple; United Kingdom"
+      },
+      {
+        "id": "8444f5245edb2500c95934868de80039",
+        "company": "JYSK",
+        "role": "Sales Assistant - Cardiff - 30h/week",
+        "location": "Cardiff, United Kingdom"
+      },
+      {
+        "id": "6cc1eec551d7447855c9b1176388eae4",
+        "company": "JYSK",
+        "role": "Sales Assistant - Cardiff - 20h/week",
+        "location": "Cardiff, United Kingdom"
+      },
+      {
+        "id": "5a0968a074fa418e51268d432ed4d10d",
+        "company": "JYSK",
+        "role": "Sales Assistant - Cardiff - 12h/week",
+        "location": "Cardiff, United Kingdom"
+      },
+      {
+        "id": "a6a40934a333012541e97bbdb5094ab6",
+        "company": "JYSK",
+        "role": "Sales Assistant - Cardiff - 8h/week",
+        "location": "Cardiff, United Kingdom"
+      },
+      {
+        "id": "14f8f5f3c81e6d129e5aa0047571f795",
+        "company": "Nando's",
+        "role": "Front Of House Nandoca",
+        "location": "Orpington, United Kingdom"
+      },
+      {
+        "id": "541d214d13247fe58ea05d1e1b84b23a",
+        "company": "Nando's",
+        "role": "Back Of House Nandoca",
+        "location": "Orpington, United Kingdom"
+      },
+      {
+        "id": "b49ee7e169990847f719755df9a1d43a",
+        "company": "Nuffield Health",
+        "role": "Front Of House Team Member (bank)",
+        "location": "Bloomsbury, United Kingdom"
+      },
+      {
+        "id": "29e141b796893e71b1bbf1c37c37e040",
+        "company": "Asda",
+        "role": "Customer Delivery Driver",
+        "location": "Brighton; United Kingdom"
+      },
+      {
+        "id": "1cda8a540a792f54dd25795d4760bd6d",
+        "company": "Iceland Foods",
+        "role": "Home Delivery Driver",
+        "location": "Stafford, United Kingdom"
+      },
+      {
+        "id": "3656c76a78017b6b9db68e12f4287745",
+        "company": "Iceland Foods",
+        "role": "Home Delivery Driver (inside M25)",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "defaf1fc4eafff6f3bf22bfc040a50b5",
+        "company": "Iceland Foods",
+        "role": "Retail Assistant",
+        "location": "Basingstoke, United Kingdom"
+      },
+      {
+        "id": "3ec79d3aa4f7bdae2407cc4cd82e751e",
+        "company": "Iceland Foods",
+        "role": "Cleaner",
+        "location": "Tiptree, Essex, United Kingdom"
+      },
+      {
+        "id": "7c1f552e3afe09aaa5bf512f49f2e57c",
+        "company": "Iceland Foods",
+        "role": "Retail Assistant - Online Picker",
+        "location": "Bristol, United Kingdom"
+      },
+      {
+        "id": "d0019e70453c7240bf5380583a078fa8",
+        "company": "Lidl",
+        "role": "Customer Assistant",
+        "location": "Motherwell, United Kingdom"
+      },
+      {
+        "id": "1f17c028c53fc72ae2cc588202637862",
+        "company": "Superdrug",
+        "role": "Retail Supervisor",
+        "location": "Burgess Hill, United Kingdom"
+      },
+      {
+        "id": "b026112743e3bc3765c609f4c7accc45",
+        "company": "Greene King",
+        "role": "Cleaner",
+        "location": "Farmborough, United Kingdom"
+      },
+      {
+        "id": "b7f130a9c145db61722fe1df6e81144a",
+        "company": "The Works Stores Ltd",
+        "role": "Retail Deputy Manager",
+        "location": "Ilford, United Kingdom"
+      },
+      {
+        "id": "af3fe13f7bf59811fe41b35248a18f58",
+        "company": "Entain",
+        "role": "Retail Customer Service",
+        "location": "Doncaster, United Kingdom"
+      },
+      {
+        "id": "5cbf30e693228e2455a8c80b64eaca88",
+        "company": "Greene King",
+        "role": "Kitchen Assistant",
+        "location": "Burnley, United Kingdom"
+      },
+      {
+        "id": "050c2777b5c3ff7ff37678916a2cd4f8",
+        "company": "Greene King",
+        "role": "Team Leader",
+        "location": "Baldock, United Kingdom"
+      },
+      {
+        "id": "b4a9a0eb08f30f56e08f96eda966b354",
+        "company": "Greene King",
+        "role": "Chef",
+        "location": "Mansfield, United Kingdom"
+      },
+      {
+        "id": "7eadf37c0ed27ec9d48fb401f0b4bd9f",
+        "company": "Sports Direct",
+        "role": "Casual Sales Assistant",
+        "location": "Redcar, United Kingdom"
+      },
+      {
+        "id": "408946ac5e963bd6d1534391e8ba62d3",
+        "company": "Mountain Warehouse",
+        "role": "Uk Sales Assistant (chain 1)",
+        "location": "Llandudno, United Kingdom"
+      },
+      {
+        "id": "e87ba67717dcfc932a689e44dd1425b9",
+        "company": "Iceland Foods",
+        "role": "Retail Assistant - Online Picker (inside M25)",
+        "location": "Rotherham, United Kingdom"
+      },
+      {
+        "id": "30e707009c92eb44721492a306ba4689",
+        "company": "Sofitel Sydney Wentworth",
+        "role": "Barista",
+        "location": "Edinburgh, United Kingdom"
+      },
+      {
+        "id": "6a7ffd9ab6601940bc1dd19ea3db8d39",
+        "company": "Costa Coffee",
+        "role": "Barista",
+        "location": "Rustington, United Kingdom"
+      },
+      {
+        "id": "b4d210b6b1523ca742549a3fba72a7a9",
+        "company": "HUGO BOSS AG",
+        "role": "Sales Associate (full Time) - Cardiff (temporary)",
+        "location": "Cardiff; United Kingdom"
+      },
+      {
+        "id": "6cdc5d19cb63a87aefaf3188d4f8db5f",
+        "company": "Nuffield Health",
+        "role": "Lifeguard (bank)",
+        "location": "Romford, United Kingdom"
+      },
+      {
+        "id": "a46153f910b50b8d488fb8d3dccaca77",
+        "company": "Mango",
+        "role": "Multifunctional Sales Associate (20 Hours, Trafford Centre Sc)",
+        "location": "Manchester, United Kingdom"
+      },
+      {
+        "id": "22c47107db8dadaf35d21f67f83e7612",
+        "company": "Primark",
+        "role": "Retail Assistant - Night Shift",
+        "location": "Glasgow; United Kingdom"
+      },
+      {
+        "id": "b75fb031761240cfc1f3a66ea59d13b6",
+        "company": "The Works Stores Ltd",
+        "role": "Retail Sales Assistant - Keyholder",
+        "location": "Shipley, United Kingdom"
+      },
+      {
+        "id": "106dcf427a25550a65b0ecaf57ae9b42",
+        "company": "sb-fm",
+        "role": "Cleaner",
+        "location": "Oxford, United Kingdom"
+      },
+      {
+        "id": "d65148a03a918c6508360200f8b69483",
+        "company": "Costa Coffee",
+        "role": "Barista Part Time, Fix Term Contract 12h",
+        "location": "Sainsbury's, United Kingdom"
+      },
+      {
+        "id": "9b43aab44b3fc861af78a63ca56aa264",
+        "company": "Royal Mail",
+        "role": "Postal Delivery Driver (postie) Bow Delivery Office (e3 2aa)",
+        "location": "Bow, United Kingdom"
+      },
+      {
+        "id": "62497a6b08a242aa4bdc1a11af36b52e",
+        "company": "Royal Mail",
+        "role": "Mgv Driver",
+        "location": "Wolverhampton, United Kingdom"
+      },
+      {
+        "id": "58e94f0105ac6cd2292f2f6f86c7a7c2",
+        "company": "Greggs",
+        "role": "Team Member Coniston Road Flitwick, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 10 January, 2027 Posted On 21 December, 2026 Contract Hours 8",
+        "location": "Flitwick, United Kingdom"
+      },
+      {
+        "id": "8120bc0aafeba0c01dd7117b573fe355",
+        "company": "Greggs",
+        "role": "Team Member Merthyr Tydfil, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 24 December, 2026 Posted On 21 December, 2026 Contract Hours 16",
+        "location": "Merthyr Tydfil, United Kingdom"
+      },
+      {
+        "id": "9553c2be070221c3095888d3b945efe3",
+        "company": "Greggs",
+        "role": "Team Member Kipling Court Carterton, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 31 January, 2027 Posted On 21 December, 2026 Contract Hours 20",
+        "location": "Carterton, United Kingdom"
+      },
+      {
+        "id": "a0c8d3acebfd4330f21f171920ee39d9",
+        "company": "Greggs",
+        "role": "Team Member Coniston Road Flitwick, United Kingdom £12.91 Per Hour, If You Are Under 18 This Will Be £11.03 Per Hour Permanent Apply By 31 December, 2026 Posted On 21 December, 2026 Contract Hours 10",
+        "location": "Flitwick, United Kingdom"
+      },
+      {
+        "id": "fc1e786eb24175e972779a512d3b5838",
+        "company": "Nuffield Health",
+        "role": "Healthcare Assistant",
+        "location": "Hereford; United Kingdom"
+      },
+      {
+        "id": "175594e2be2d77423d66add6d7c45f88",
+        "company": "DHL Group",
+        "role": "Part Time Warehouse Operative Hull (sat & Sun Only)",
+        "location": "Doncaster; United Kingdom"
+      },
+      {
+        "id": "a1295e207edfb948e5793f41a49693b4",
+        "company": "Sanctuary Housing Association",
+        "role": "Care Assistant",
+        "location": "Bilston, West Midlands, United Kingdom"
+      },
+      {
+        "id": "a35775cb63277367d6fd08eb81f9a76e",
+        "company": "Morrisons",
+        "role": "Customer Assistant - Nights",
+        "location": "Lakeside Parkway, United Kingdom"
+      },
+      {
+        "id": "440d08538a710c9efa32d368aad0772e",
+        "company": "VF Corporation",
+        "role": "Sales Associate - The North Face",
+        "location": "Tewkesbury; Tewkesbury; United Kingdom"
+      },
+      {
+        "id": "252c10eda446491c925d922922cbe092",
+        "company": "Halfords Group",
+        "role": "Customer Sales Advisor",
+        "location": "Renfrewshire, United Kingdom"
+      },
+      {
+        "id": "82728b8a395fc7c97c5ef2c7cb6cd70a",
+        "company": "Royal Mail",
+        "role": "Postal Delivery Driver (postie): Halesworth Delivery Office (ip19 8aa)",
+        "location": "Halesworth, United Kingdom"
+      },
+      {
+        "id": "5ded1b7c857f1f77edecb4fcc8b3b994",
+        "company": "Royal Mail",
+        "role": "Postal Delivery Driver (postie): Feltham Delivery Office - Tw13 7hh",
+        "location": "Feltham, United Kingdom"
+      },
+      {
+        "id": "11ec79c8b07b87771eae77c1214ce215",
+        "company": "Royal Mail",
+        "role": "Postal Delivery Driver (postie) Leiston Delivery Office -ip16 4aa",
+        "location": "Leiston, United Kingdom"
+      },
+      {
+        "id": "d3ef5741cb5085977ed4e35430eec279",
+        "company": "Royal Mail",
+        "role": "Postal Delivery Driver - Kingston Upon Thames - Kt1 3aw",
+        "location": "Kingston Upon Thames, United Kingdom"
+      },
+      {
+        "id": "e0f17d68da8f96993216ba1ace9d964b",
+        "company": "Entain",
+        "role": "Retail Customer Service - Evenings & Weekends",
+        "location": "Swansea, United Kingdom"
+      },
+      {
+        "id": "7ef8ce776c1819a0ddbe4a9262ad1c0a",
+        "company": "Agincare Group",
+        "role": "Care Assistant - Nights Peckham, United Kingdom (incl. Northern Ireland) £14.80 Part Time Apply By 13 January, 2027",
+        "location": "Peckham; London; United Kingdom"
+      },
+      {
+        "id": "df75327fe95523543e794179c673a624",
+        "company": "Agincare Group",
+        "role": "Care Assistant Paignton, United Kingdom (incl. Northern Ireland) £12.75 Per Hour Part Time Apply By 13 January, 2027",
+        "location": "Paignton, United Kingdom"
+      },
+      {
+        "id": "cb156ab620d96d5668f6eedb3abbd506",
+        "company": "Lidl",
+        "role": "Retail Shift Manager",
+        "location": "Runcorn, United Kingdom"
+      },
+      {
+        "id": "7e10ef54387f63205bbcf298761904f0",
+        "company": "Ramsay Health Care UK",
+        "role": "Healthcare Assistant",
+        "location": "Stafford, United Kingdom"
+      },
+      {
+        "id": "fe9cd8f65445df211b77a95afced5dc8",
+        "company": "WH Smith",
+        "role": "Sales Assistant - Whsmith Norwich Railway",
+        "location": "Norwich, United Kingdom"
+      },
+      {
+        "id": "63a1b5f843870263bf0fa99f09968f6a",
+        "company": "DePuy Synthes (Johnson & Johnson)",
+        "role": "Sales Associate - Endomechanical & Energy |johnson & Johnson Medtech | Surgery| South East/ South Central England (12 Months Fixed Term)",
+        "location": "Maidenhead; Berkshire; United Kingdom"
+      },
+      {
+        "id": "10b57dd72e23053c8c2fa252cfcfd3ea",
+        "company": "Nuffield Health",
+        "role": "3rd In Charge/senior Nursery Nurse",
+        "location": "St Albans, United Kingdom"
+      },
+      {
+        "id": "adb93f1a91e0ff50c2a3c86395b5e188",
+        "company": "Tesco",
+        "role": "Customer Delivery Driver Weekend - Andover Extra",
+        "location": "Andover, United Kingdom"
+      },
+      {
+        "id": "ea62ec4989292cd2b1cc4c71c6a0ce1f",
+        "company": "Bluegreen Vacations",
+        "role": "Housekeeper",
+        "location": "Burton-On-Trent, United Kingdom"
+      },
+      {
+        "id": "dd90801af06d529ccacb8acfcb8ab7d1",
+        "company": "Childbase Partnership",
+        "role": "Qualified Nursery Practitioner (lunch Cover) Hemel Hempstead, United Kingdom £13.00–£15.59 Per Hour. Part Time, Permanent Apply By No Expiry Date Posted On 26 November, 2026",
+        "location": "Hemel Hempstead, United Kingdom"
+      },
+      {
+        "id": "4934c876d260b1ba1c8996f21422d8ce",
+        "company": "Childbase Partnership",
+        "role": "Nursery Practitioner (lunch Cover) Headington, Oxford, United Kingdom £12.87-£16.22 Per Hour. Part Time, Permanent Apply By No Expiry Date Posted On 25 November, 2026",
+        "location": "Headington, Oxford, United Kingdom"
+      },
+      {
+        "id": "cdaa0eedaaa127e75a07fb8e5a699a9e",
+        "company": "DHL Group",
+        "role": "Hgv Class 1 Driver",
+        "location": "Harlow, United Kingdom"
+      },
+      {
+        "id": "7499cc56fc3e223897516284dfee4bb3",
+        "company": "DHL Group",
+        "role": "Hgv Class 2 Driver",
+        "location": "Harlow, United Kingdom"
+      },
+      {
+        "id": "4a5367088c63d16a7d95ccd4fec658e8",
+        "company": "Childbase Partnership",
+        "role": "Qualified Nursery Practitioner Aylesbury, United Kingdom £27,040-£33,737.60 Per Annum (pro-rata) | £13.00-£16.22 Per Hour. Part Time, Permanent Apply By No Expiry Date Posted On 20 November, 2026",
+        "location": "Aylesbury, United Kingdom"
+      },
+      {
+        "id": "7b4e75bb6218923cce52382bc1aa88c0",
+        "company": "Soeur",
+        "role": "Sales Associate - Part Time Permanent",
+        "location": "London, United Kingdom"
+      },
+      {
+        "id": "a9d219df471e63d01a63e2b435d0c917",
+        "company": "Childbase Partnership",
+        "role": "Qualified Nursery Practitioner (lunch Cover) Aylesbury, United Kingdom £13.00–£16.22 Per Hour. Part Time, Permanent Apply By No Expiry Date Posted On 19 November, 2026",
+        "location": "Aylesbury, United Kingdom"
+      },
+      {
+        "id": "7cb4236bcf615b1b379e9e281141f52b",
+        "company": "Royal Mencap Society",
+        "role": "Support Worker Spalding",
+        "location": "Spalding; United Kingdom"
+      },
+      {
+        "id": "00cfd921f91411b22736d16214017593",
+        "company": "Childbase Partnership",
+        "role": "Nursery Practitioner (lunch Cover) Tywford, United Kingdom £12.87-£16.22 Per Hour. Part Time, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Twyford, United Kingdom"
+      },
+      {
+        "id": "011f90ee794823ab62ea1a62dfbf4c80",
+        "company": "Greggs",
+        "role": "Retail Replenishment Planner Newcastle Upon Tyne, United Kingdom £29,461 Per Annu Permanent Apply By 1 December, 2026 Posted On 17 November, 2026 Contract Hours 21",
+        "location": "Newcastle Upon Tyne, United Kingdom"
+      },
+      {
+        "id": "1477ae1a1d8173a5d6dc26799a1da58c",
+        "company": "The Brandon Trust",
+        "role": "Support Worker - St Cleer Bodmin, United Kingdom £13.46 - £13.69 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Cleer, United Kingdom"
+      },
+      {
+        "id": "14a8801affb436f2745a6387b7722e48",
+        "company": "The Brandon Trust",
+        "role": "Support Worker - Camborne Camborne, United Kingdom £13.46 - £13.69 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Camborne, United Kingdom"
+      },
+      {
+        "id": "25984e2854409032f38c1d899779932b",
+        "company": "The Brandon Trust",
+        "role": "Part Time Support Worker - Truro Truro, United Kingdom £13.46 - £13.69 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Truro, United Kingdom"
+      },
+      {
+        "id": "394dbcdbd69b7eabe03a296ab84f9d8e",
+        "company": "dorsetcouncil",
+        "role": "Teaching Assistant At Christchurch Junior School",
+        "location": "Christchurch; UK"
+      },
+      {
+        "id": "3be84ac8dca76f22b1eadebaf9beef22",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Hertford, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Hertford, United Kingdom"
+      },
+      {
+        "id": "3d4ecf4526591e2499f04ba0077a9ca5",
+        "company": "Childbase Partnership",
+        "role": "Seasonal Nursery Practitioner Cambridge, United Kingdom £13.45-£14.79 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Cambridge, United Kingdom"
+      },
+      {
+        "id": "4442a637c76a7d70627552f65bf87494",
+        "company": "The Brandon Trust",
+        "role": "Support Worker - St Agnes St Agnes, United Kingdom £13.46 - £13.69 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "St Agnes, United Kingdom"
+      },
+      {
+        "id": "4a15f0b7de515ed9bd2ff8bff52d69dc",
+        "company": "The Brandon Trust",
+        "role": "Support Worker - Roche Roche, United Kingdom £13.46 - £13.69 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Roche, United Kingdom"
+      },
+      {
+        "id": "5914faf34676a008a3e0d2befa48fc97",
+        "company": "dorsetcouncil",
+        "role": "Secondary Teaching Assistant At St Peter's",
+        "location": "Weymouth, United Kingdom"
+      },
+      {
+        "id": "620665994d2fe8998388bc5b497d8998",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Chiswick, United Kingdom £14.11-£14.80 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Chiswick, United Kingdom"
+      },
+      {
+        "id": "6355b311b8583d2b93ccad590a668242",
+        "company": "Childbase Partnership",
+        "role": "Nursery Practitioner (lunch Cover) Swindon, United Kingdom £12.87-£14.87 Per Hour. Part Time, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Swindon, United Kingdom"
+      },
+      {
+        "id": "7265b2a6907ae2a7acfb787a82214b27",
+        "company": "Childbase Partnership",
+        "role": "Seasonal Nursery Practitioner Chobham, Woking, United Kingdom £12.87-£14.38 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Chobham, Woking, United Kingdom"
+      },
+      {
+        "id": "766f0adf43fb324447a9b834d9350ab7",
+        "company": "Beaverbrooks",
+        "role": "Sales Assistant Trafford Centre, Manchester, United Kingdom £13.81 Per Hour; Ote 1st Year £23,923.65 Permanent – Part-time Apply By No Expiry Date",
+        "location": "Manchester, United Kingdom"
+      },
+      {
+        "id": "8a82026ed3c1513306149132aeedc2f2",
+        "company": "Childbase Partnership",
+        "role": "Qualified Relief Nursery Practitioner Cambridge, United Kingdom £13.50-£14.79 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Cambridge, United Kingdom"
+      },
+      {
+        "id": "98487a4adae11a65be5f37c10aca5516",
+        "company": "The Brandon Trust",
+        "role": "Support Worker - Newquay Newquay, United Kingdom £13.46 - £13.69 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Newquay, United Kingdom"
+      },
+      {
+        "id": "a46301af3409f10736f5ffe56ff8735f",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant Loughborough, United Kingdom £12.71 - £12.71 Maternity Cover Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Loughborough, United Kingdom"
+      },
+      {
+        "id": "a8e2b553ec3072a31674d5727def490a",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Hemel Hempstead, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Hemel Hempstead, United Kingdom"
+      },
+      {
+        "id": "aa17880661fd8c97e78b441e4c51fa13",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Welwyn Garden City, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Welwyn Garden City; United Kingdom"
+      },
+      {
+        "id": "afb4313552765a9525a1db4f78038315",
+        "company": "SeeAbility",
+        "role": "Female Weekend Support Worker Maternity Cover",
+        "location": "Exeter, Devon, United Kingdom"
+      },
+      {
+        "id": "b3e185da6d2a4b33817bd60a313e4136",
+        "company": "Carlisle Support Services",
+        "role": "Relief Security Officer Stevenage, United Kingdom 13.45 Temporary/casual Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Stevenage, United Kingdom"
+      },
+      {
+        "id": "b5bb2866d860deac3d9b576b3ab314fd",
+        "company": "SeeAbility",
+        "role": "Female Bank Support Worker",
+        "location": "Basingstoke, Hampshire, United Kingdom"
+      },
+      {
+        "id": "bbc32bd23a9e7a01ca8562a5d0f66719",
+        "company": "Childbase Partnership",
+        "role": "Nursery Team Leader Reading, United Kingdom £33,150.20-£36,836.80 Per Annum (pro-rata) | £15.94-£17.71 Per Hour. Full Time, Fixed Term Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Reading, United Kingdom"
+      },
+      {
+        "id": "be8704cfe37f19dcebea4b8189016138",
+        "company": "Agincare Group",
+        "role": "Senior Care Assistant - Driver Only Andover, United Kingdom (incl. Northern Ireland) Up To £13.70 Per Hour Part Time Apply By 17 December, 2026",
+        "location": "Andover, United Kingdom"
+      },
+      {
+        "id": "be8c4211bc409f14fe0a96b070013862",
+        "company": "Agincare Group",
+        "role": "Care Assistant - Driver Only Paignton, United Kingdom (incl. Northern Ireland) Up To £14.20 Per Hour Part Time Apply By 17 December, 2026",
+        "location": "Paignton, United Kingdom; Newton Abbott, United Kingdom; Northern Ireland"
+      },
+      {
+        "id": "c2d870f0dd48143a04e91ffc2e1166b6",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Headington, Oxford, United Kingdom £12.87-£14.38 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Headington, Oxford, United Kingdom"
+      },
+      {
+        "id": "caee6a2e4b407d534fc17ac5fcb01290",
+        "company": "The Brandon Trust",
+        "role": "Support Worker - St Columb St Columb, United Kingdom £13.46 - £13.69 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "St Columb, United Kingdom"
+      },
+      {
+        "id": "cfbb3093294a6fa3c4370746aece0fdb",
+        "company": "The Brandon Trust",
+        "role": "Response Team Support Worker - Cornwall Camborne, United Kingdom £15.16 - £15.16 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Cornwall; Camborne; United Kingdom"
+      },
+      {
+        "id": "d0110d07c1bb1a8c59ea0f0bc3d021c9",
+        "company": "Childbase Partnership",
+        "role": "Qualified Relief Nursery Practitioner St Albans, United Kingdom £12.93-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "St Albans; United Kingdom"
+      },
+      {
+        "id": "d278ea8f708d124c5be4099129c50673",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Winchester, United Kingdom £12.87-£14.33 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Winchester, United Kingdom"
+      },
+      {
+        "id": "dfb8d0e1b258053628465d9fca847cbf",
+        "company": "The Brandon Trust",
+        "role": "Support Worker - Bodmin Bodmin, United Kingdom £13.46 - £13.69 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Bodmin; United Kingdom"
+      },
+      {
+        "id": "e1c65b7404e603731a380263fdc6dcae",
+        "company": "Childbase Partnership",
+        "role": "Seasonal Nursery Practitioner Headington, Oxford, United Kingdom £12.87-£14.38 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Headington, Oxford, United Kingdom"
+      },
+      {
+        "id": "e8b4855d59df917b617e18bcfcdda536",
+        "company": "Childbase Partnership",
+        "role": "Nursery Cook / Chef Reading, United Kingdom £25,330.50-£31,200 Per Annum (pro-rata) | £12.99-£16.00 Per Hour. Full Time, Fixed Term Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Reading, United Kingdom"
+      },
+      {
+        "id": "e8f147919f923f914be8957169d8abe6",
+        "company": "Childbase Partnership",
+        "role": "Relief Nursery Practitioner Chobham, Woking, United Kingdom £12.87-£14.38 Per Hour. Relief/seasonal, Permanent Apply By No Expiry Date Posted On 17 November, 2026",
+        "location": "Chobham, Woking, United Kingdom"
+      },
+      {
+        "id": "f090474baa11c1fb502ed3580f5f8649",
+        "company": "The Brandon Trust",
+        "role": "Support Worker - Liskeard Liskeard, United Kingdom £13.46 - £13.69 Permanent - Full Time & Part-time Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Liskeard, United Kingdom"
+      },
+      {
+        "id": "f7f3d0ec9c2234fea128dc16740967e3",
+        "company": "Aspens Services Ltd",
+        "role": "Catering Assistant Stanwell, Staines-upon-thames, United Kingdom £12.71 - £12.71 Maternity Cover Apply By 17 December, 2026 Posted On 17 November, 2026",
+        "location": "Staines-upon-thames, United Kingdom"
+      },
+      {
+        "id": "0e553eb9f6c4d5a44e02c5d7bcdcc79e",
+        "company": "Costa Coffee",
+        "role": "Barista - Pt - Fixed Term - Chadwell Heath - Rm6 4hx.",
+        "location": "Chadwell Heath, United Kingdom"
+      },
+      {
+        "id": "e9ab7e30e2a39e3e21000f45b5b0c473",
+        "company": "Costa Coffee",
+        "role": "Barista Maestro (supervisor) Part Time",
+        "location": "Rushden, United Kingdom"
+      },
+      {
+        "id": "536fc0404eea8651996dbd94903bf17e",
+        "company": "Junior Adventures Group",
+        "role": "Breakfast & After School Club Eyfs Level 3 Qualified Playworker - Northwood Ha6",
+        "location": "Northwood, United Kingdom"
+      },
+      {
+        "id": "492ee734706863e63a12110984e5f5e1",
+        "company": "Deliveroo",
+        "role": "Warehouse Associate - Part Time",
+        "location": "London, United Kingdom"
+      }
+    ],
+    "meaning": "No longer selected; not proof of closure"
   }
 ]
