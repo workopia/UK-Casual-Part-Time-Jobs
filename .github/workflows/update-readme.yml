@@ -22,8 +22,8 @@ jobs:
     # self-heal when listings.json changed WITHOUT a README update (manual/remote edits).
     if: github.event_name == 'workflow_dispatch' || !contains(join(github.event.head_commit.modified, ','), 'README.md')
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 20
       - name: Validate structured data
